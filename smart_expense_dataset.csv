@@ -1,0 +1,1501 @@
+Transaction_ID,Date,Description,Amount,Type,Category,Payment_Mode,User_Type,Business_Type
+T0884,2025-01-01,shoes,1455.24,Expense,Shopping,Card,Personal,None
+T0606,2025-01-02,electricity bill,2408.08,Expense,Electricity,Card,Business,Retail
+T1215,2025-01-03,medical test,694.4,Expense,Healthcare,Bank,Personal,None
+T1483,2025-01-03,vegetables,398.5,Expense,Food,Bank,Business,Salon
+T1119,2025-01-04,monthly salary,17097.26,Income,Salary,Card,Personal,None
+T0680,2025-01-05,course fee,2642.09,Expense,Education,UPI,Personal,None
+T0677,2025-01-05,books,1720.21,Expense,Education,Cash,Personal,None
+T0781,2025-01-05,stationery,2218.77,Expense,Education,Card,Personal,None
+T0772,2025-01-06,monthly rent,7190.05,Expense,Rent,Card,Personal,None
+T0369,2025-01-06,household items,1246.54,Expense,Shopping,Bank,Business,Freelancer
+T0818,2025-01-06,food delivery,352.68,Expense,Food,UPI,Business,Retail
+T1336,2025-01-06,monthly rent,7514.6,Expense,Rent,Bank,Personal,None
+T0231,2025-01-07,household items,1063.95,Expense,Shopping,UPI,Personal,None
+T0005,2025-01-07,shoes,1173.37,Expense,Shopping,Card,Business,Freelancer
+T1140,2025-01-08,cab ride,292.81,Expense,Transport,Card,Personal,None
+T0241,2025-01-08,monthly rent,6858.77,Expense,Rent,Cash,Personal,None
+T1384,2025-01-09,monthly rent,7127.77,Expense,Rent,Bank,Personal,None
+T1414,2025-01-09,equipment maintenance,2779.4,Expense,Maintenance,Bank,Business,Cafe
+T1310,2025-01-09,electricity bill,1953.8,Expense,Electricity,UPI,Business,Salon
+T1471,2025-01-10,electricity bill,2187.71,Expense,Electricity,UPI,Business,Freelancer
+T0886,2025-01-10,product purchase,9104.78,Expense,Inventory,Card,Business,Cafe
+T1022,2025-01-12,product purchase,6127.68,Expense,Inventory,Card,Business,Salon
+T0771,2025-01-12,clothes purchase,1381.06,Expense,Shopping,UPI,Personal,None
+T1206,2025-01-13,outing,503.65,Expense,Entertainment,Bank,Personal,None
+T0113,2025-01-13,staff payment,12635.52,Expense,Employee Salary,Card,Business,Retail
+T0432,2025-01-13,medical test,464.15,Expense,Healthcare,Card,Personal,None
+T0711,2025-01-13,equipment maintenance,2075.97,Expense,Maintenance,UPI,Business,Cafe
+T0132,2025-01-13,part time salary,16703.63,Income,Salary,Bank,Personal,None
+T0744,2025-01-14,product sales,8372.47,Income,Sales,Card,Business,Freelancer
+T0738,2025-01-14,vegetables,357.77,Expense,Food,Cash,Personal,None
+T1375,2025-01-14,part time salary,20869.38,Income,Salary,Bank,Personal,None
+T0698,2025-01-14,petrol,201.45,Expense,Transport,UPI,Business,Freelancer
+T1090,2025-01-15,household items,1181.7,Expense,Shopping,Card,Business,Cafe
+T0540,2025-01-15,grocery shopping,272.43,Expense,Food,Bank,Personal,None
+T0291,2025-01-17,auto fare,250.26,Expense,Transport,Cash,Personal,None
+T1127,2025-01-17,coffee,320.56,Expense,Food,UPI,Personal,None
+T1470,2025-01-17,household items,1323.03,Expense,Shopping,UPI,Business,Retail
+T0443,2025-01-17,clothes purchase,769.13,Expense,Shopping,Card,Business,Freelancer
+T0351,2025-01-18,train ticket,274.55,Expense,Transport,Card,Personal,None
+T0433,2025-01-18,monthly rent,7612.05,Expense,Rent,UPI,Personal,None
+T0765,2025-01-18,cab ride,313.79,Expense,Transport,UPI,Personal,None
+T0267,2025-01-19,online shopping,1584.95,Expense,Shopping,Card,Personal,None
+T0642,2025-01-21,doctor visit,953.64,Expense,Healthcare,Card,Personal,None
+T1390,2025-01-22,stationery,1858.43,Expense,Education,Card,Personal,None
+T0912,2025-01-22,printing flyers,1559.17,Expense,Marketing,UPI,Business,Cafe
+T0601,2025-01-23,clothes purchase,1391.92,Expense,Shopping,Card,Personal,None
+T0400,2025-01-24,staff payment,15285.09,Expense,Employee Salary,Cash,Business,Freelancer
+T1419,2025-01-24,medicine,935.09,Expense,Healthcare,Card,Personal,None
+T1490,2025-01-25,outing,613.63,Expense,Entertainment,Cash,Personal,None
+T1197,2025-01-26,monthly salary,16441.68,Income,Salary,Bank,Personal,None
+T0148,2025-01-27,coffee,231.74,Expense,Food,UPI,Personal,None
+T0664,2025-01-27,stock purchase,6164.92,Expense,Inventory,Bank,Business,Salon
+T1453,2025-01-28,product purchase,7129.46,Expense,Inventory,Card,Business,Freelancer
+T0118,2025-01-30,movie ticket,394.82,Expense,Entertainment,Bank,Personal,None
+T1240,2025-01-30,medical test,948.28,Expense,Healthcare,Card,Personal,None
+T0177,2025-01-30,coffee,304.71,Expense,Food,Card,Personal,None
+T1458,2025-01-30,college fees,2297.51,Expense,Education,Card,Personal,None
+T0230,2025-01-30,doctor visit,823.04,Expense,Healthcare,Card,Personal,None
+T1330,2025-01-30,medicine,812.52,Expense,Healthcare,Bank,Personal,None
+T1047,2025-01-30,grocery shopping,339.7,Expense,Food,Bank,Personal,None
+T1233,2025-01-30,petrol,255.87,Expense,Transport,Cash,Business,Cafe
+T0003,2025-01-31,college fees,2400.66,Expense,Education,Cash,Personal,None
+T1054,2025-01-31,auto fare,272.2,Expense,Transport,Bank,Personal,None
+T0592,2025-01-31,stock purchase,6245.81,Expense,Inventory,Card,Business,Retail
+T0396,2025-02-02,online shopping,1121.55,Expense,Shopping,Bank,Personal,None
+T0354,2025-02-02,petrol,252.51,Expense,Transport,UPI,Personal,None
+T0141,2025-02-03,medical test,763.36,Expense,Healthcare,Bank,Personal,None
+T0203,2025-02-03,customer payment,9957.91,Income,Sales,Cash,Business,Freelancer
+T0649,2025-02-03,subscription,479.22,Expense,Entertainment,Cash,Personal,None
+T0986,2025-02-03,coffee,240.61,Expense,Food,Bank,Personal,None
+T0614,2025-02-04,outing,398.71,Expense,Entertainment,UPI,Personal,None
+T1080,2025-02-04,employee salary,14413.0,Expense,Employee Salary,Bank,Business,Salon
+T1012,2025-02-06,doctor visit,759.42,Expense,Healthcare,Card,Personal,None
+T1267,2025-02-06,medical test,718.65,Expense,Healthcare,Cash,Personal,None
+T0295,2025-02-07,restaurant bill,323.54,Expense,Food,UPI,Personal,None
+T0373,2025-02-07,electricity bill,2270.17,Expense,Electricity,Card,Business,Freelancer
+T0297,2025-02-07,customer payment,9682.73,Income,Sales,UPI,Business,Salon
+T0374,2025-02-08,auto fare,304.89,Expense,Transport,Card,Personal,None
+T0598,2025-02-08,books,1771.22,Expense,Education,UPI,Personal,None
+T0944,2025-02-08,electricity bill,1767.87,Expense,Electricity,Card,Business,Retail
+T0072,2025-02-09,monthly rent,10214.77,Expense,Rent,Card,Personal,None
+T0347,2025-02-09,outing,369.67,Expense,Entertainment,Bank,Personal,None
+T0992,2025-02-10,restaurant bill,192.28,Expense,Food,Card,Personal,None
+T1434,2025-02-11,auto fare,232.71,Expense,Transport,Card,Personal,None
+T1363,2025-02-11,monthly salary,16855.15,Income,Salary,Cash,Personal,None
+T0792,2025-02-11,monthly salary,17116.83,Income,Salary,UPI,Personal,None
+T0304,2025-02-13,printing flyers,1664.8,Expense,Marketing,UPI,Business,Freelancer
+T0168,2025-02-14,part time salary,22133.48,Income,Salary,Bank,Personal,None
+T0804,2025-02-14,online shopping,1123.07,Expense,Shopping,UPI,Personal,None
+T1150,2025-02-14,food delivery,257.65,Expense,Food,Cash,Personal,None
+T1001,2025-02-14,social media promotion,1877.83,Expense,Marketing,Cash,Business,Cafe
+T0008,2025-02-14,equipment maintenance,2276.28,Expense,Maintenance,UPI,Business,Retail
+T0554,2025-02-15,grocery shopping,317.92,Expense,Food,Bank,Business,Cafe
+T1039,2025-02-15,train ticket,270.5,Expense,Transport,UPI,Business,Salon
+T0684,2025-02-16,doctor visit,797.93,Expense,Healthcare,Card,Personal,None
+T1371,2025-02-16,doctor visit,710.5,Expense,Healthcare,Bank,Personal,None
+T0328,2025-02-16,raw materials,7807.08,Expense,Inventory,Bank,Business,Cafe
+T0724,2025-02-16,staff payment,14172.34,Expense,Employee Salary,UPI,Business,Cafe
+T0199,2025-02-16,product purchase,6904.93,Expense,Inventory,UPI,Business,Freelancer
+T0084,2025-02-17,monthly salary,14960.74,Income,Salary,Bank,Personal,None
+T1283,2025-02-18,monthly rent,9019.68,Expense,Rent,UPI,Personal,None
+T0409,2025-02-18,electricity bill,1838.98,Expense,Electricity,Bank,Business,Salon
+T0020,2025-02-18,household items,913.59,Expense,Shopping,UPI,Business,Cafe
+T1324,2025-02-20,monthly rent,8700.56,Expense,Rent,Cash,Personal,None
+T0924,2025-02-20,bus ticket,227.23,Expense,Transport,Cash,Personal,None
+T0654,2025-02-20,books,1721.77,Expense,Education,Cash,Personal,None
+T0041,2025-02-21,shop repair,2265.85,Expense,Maintenance,Cash,Business,Retail
+T1316,2025-02-23,online shopping,935.74,Expense,Shopping,UPI,Business,Freelancer
+T1261,2025-02-24,employee salary,13756.24,Expense,Employee Salary,Bank,Business,Retail
+T0618,2025-02-24,books,2430.87,Expense,Education,Bank,Personal,None
+T0739,2025-02-24,product sales,10831.55,Income,Sales,Card,Business,Salon
+T1048,2025-02-25,monthly rent,5730.0,Expense,Rent,Bank,Personal,None
+T0674,2025-02-25,online shopping,1143.1,Expense,Shopping,Card,Business,Cafe
+T0721,2025-02-25,staff payment,13192.55,Expense,Employee Salary,Card,Business,Salon
+T1495,2025-02-26,monthly rent,10220.64,Expense,Rent,UPI,Personal,None
+T1009,2025-02-26,grocery shopping,361.43,Expense,Food,Card,Business,Cafe
+T1298,2025-02-26,cab ride,246.42,Expense,Transport,Card,Business,Salon
+T0405,2025-02-27,medicine,673.92,Expense,Healthcare,Card,Personal,None
+T0027,2025-03-01,bus ticket,206.13,Expense,Transport,Bank,Personal,None
+T0043,2025-03-02,vegetables,297.67,Expense,Food,Card,Personal,None
+T0964,2025-03-03,medicine,826.92,Expense,Healthcare,Bank,Personal,None
+T0205,2025-03-04,college fees,1616.84,Expense,Education,Bank,Personal,None
+T0389,2025-03-05,shop repair,2342.15,Expense,Maintenance,Cash,Business,Cafe
+T0580,2025-03-05,product sales,10048.96,Income,Sales,Bank,Business,Cafe
+T1187,2025-03-06,course fee,1769.78,Expense,Education,Bank,Personal,None
+T1489,2025-03-06,train ticket,188.6,Expense,Transport,Bank,Business,Retail
+T0516,2025-03-06,electricity bill,2044.75,Expense,Electricity,Cash,Business,Cafe
+T1126,2025-03-06,raw materials,5423.33,Expense,Inventory,Bank,Business,Freelancer
+T0094,2025-03-07,subscription,470.51,Expense,Entertainment,Bank,Personal,None
+T1299,2025-03-07,electricity bill,1886.64,Expense,Electricity,Bank,Business,Salon
+T1292,2025-03-07,electricity bill,2607.73,Expense,Electricity,Cash,Business,Salon
+T0582,2025-03-08,monthly salary,15266.59,Income,Salary,UPI,Personal,None
+T1059,2025-03-09,monthly rent,8782.78,Expense,Rent,Card,Personal,None
+T0647,2025-03-09,monthly rent,4116.48,Expense,Rent,UPI,Personal,None
+T1218,2025-03-10,subscription,525.11,Expense,Entertainment,Bank,Personal,None
+T1103,2025-03-11,cab ride,357.74,Expense,Transport,UPI,Personal,None
+T0028,2025-03-12,shop repair,2135.25,Expense,Maintenance,Bank,Business,Cafe
+T0034,2025-03-14,medical test,593.72,Expense,Healthcare,Bank,Personal,None
+T0142,2025-03-14,stock purchase,8441.12,Expense,Inventory,UPI,Business,Cafe
+T1129,2025-03-15,household items,1210.86,Expense,Shopping,UPI,Personal,None
+T0144,2025-03-15,medical test,757.71,Expense,Healthcare,Card,Personal,None
+T0870,2025-03-15,movie ticket,680.92,Expense,Entertainment,Card,Personal,None
+T0751,2025-03-16,social media promotion,1250.73,Expense,Marketing,UPI,Business,Cafe
+T0602,2025-03-16,monthly rent,6672.08,Expense,Rent,Card,Personal,None
+T1334,2025-03-16,grocery shopping,385.57,Expense,Food,Card,Personal,None
+T0615,2025-03-17,monthly rent,11521.88,Expense,Rent,UPI,Personal,None
+T0172,2025-03-18,doctor visit,625.65,Expense,Healthcare,Bank,Personal,None
+T1488,2025-03-18,customer payment,5692.12,Income,Sales,Card,Business,Cafe
+T0305,2025-03-18,electricity bill,1793.23,Expense,Electricity,UPI,Business,Salon
+T0428,2025-03-18,vegetables,341.54,Expense,Food,Cash,Business,Retail
+T0193,2025-03-19,stationery,2232.85,Expense,Education,Card,Personal,None
+T0061,2025-03-19,shoes,1119.34,Expense,Shopping,Cash,Business,Retail
+T1286,2025-03-20,stock purchase,5195.92,Expense,Inventory,Card,Business,Salon
+T0928,2025-03-21,shop repair,2135.8,Expense,Maintenance,Cash,Business,Retail
+T0244,2025-03-21,electricity bill,2080.5,Expense,Electricity,Card,Business,Freelancer
+T0301,2025-03-22,shoes,1042.21,Expense,Shopping,Card,Personal,None
+T1235,2025-03-22,bus ticket,222.39,Expense,Transport,UPI,Personal,None
+T0364,2025-03-22,part time salary,17693.08,Income,Salary,Bank,Personal,None
+T0849,2025-03-22,employee salary,11065.09,Expense,Employee Salary,Bank,Business,Retail
+T0631,2025-03-22,food delivery,211.39,Expense,Food,Cash,Personal,None
+T0889,2025-03-23,course fee,2378.58,Expense,Education,Card,Personal,None
+T0676,2025-03-24,shoes,1053.49,Expense,Shopping,UPI,Personal,None
+T1182,2025-03-24,shoes,1531.94,Expense,Shopping,UPI,Personal,None
+T0398,2025-03-24,equipment maintenance,2487.39,Expense,Maintenance,UPI,Business,Cafe
+T1353,2025-03-25,part time salary,18108.14,Income,Salary,Card,Personal,None
+T0104,2025-03-25,coffee,260.1,Expense,Food,Cash,Personal,None
+T0499,2025-03-26,course fee,1811.14,Expense,Education,UPI,Personal,None
+T0542,2025-03-26,equipment maintenance,1593.31,Expense,Maintenance,UPI,Business,Cafe
+T1076,2025-03-28,monthly rent,7288.99,Expense,Rent,Bank,Personal,None
+T1321,2025-03-28,household items,1237.49,Expense,Shopping,Bank,Personal,None
+T0121,2025-03-29,monthly rent,9139.09,Expense,Rent,Cash,Personal,None
+T1380,2025-03-30,monthly salary,21923.25,Income,Salary,Bank,Personal,None
+T0505,2025-03-31,petrol,229.55,Expense,Transport,Cash,Personal,None
+T0635,2025-03-31,monthly rent,6542.57,Expense,Rent,Card,Personal,None
+T0588,2025-03-31,household items,1037.61,Expense,Shopping,Cash,Personal,None
+T1211,2025-04-01,doctor visit,569.14,Expense,Healthcare,Cash,Personal,None
+T1325,2025-04-02,clothes purchase,1239.22,Expense,Shopping,Bank,Business,Retail
+T1323,2025-04-02,service revenue,8227.59,Income,Sales,Cash,Business,Salon
+T0455,2025-04-02,cab ride,235.18,Expense,Transport,Card,Personal,None
+T1064,2025-04-03,clothes purchase,841.39,Expense,Shopping,Cash,Personal,None
+T0575,2025-04-03,medical test,842.81,Expense,Healthcare,UPI,Personal,None
+T0194,2025-04-03,food delivery,235.83,Expense,Food,UPI,Business,Salon
+T0190,2025-04-03,social media promotion,1090.99,Expense,Marketing,Cash,Business,Freelancer
+T0895,2025-04-03,monthly salary,20605.01,Income,Salary,Card,Personal,None
+T0827,2025-04-04,employee salary,16054.04,Expense,Employee Salary,UPI,Business,Freelancer
+T0206,2025-04-04,coffee,252.68,Expense,Food,Cash,Business,Retail
+T0391,2025-04-04,staff payment,10478.57,Expense,Employee Salary,Cash,Business,Retail
+T1427,2025-04-05,household items,1678.39,Expense,Shopping,Cash,Personal,None
+T1202,2025-04-05,books,1983.82,Expense,Education,Card,Personal,None
+T0704,2025-04-06,movie ticket,373.24,Expense,Entertainment,UPI,Personal,None
+T0224,2025-04-06,movie ticket,354.86,Expense,Entertainment,UPI,Personal,None
+T1348,2025-04-06,medicine,856.66,Expense,Healthcare,Cash,Personal,None
+T0813,2025-04-06,clothes purchase,1544.06,Expense,Shopping,Bank,Personal,None
+T0123,2025-04-06,monthly rent,10020.02,Expense,Rent,Card,Personal,None
+T0579,2025-04-07,clothes purchase,898.97,Expense,Shopping,UPI,Personal,None
+T0901,2025-04-07,stationery,2292.68,Expense,Education,Bank,Personal,None
+T0222,2025-04-08,subscription,331.95,Expense,Entertainment,Card,Personal,None
+T0759,2025-04-09,grocery shopping,257.03,Expense,Food,Cash,Personal,None
+T0434,2025-04-09,books,2427.69,Expense,Education,Card,Personal,None
+T1239,2025-04-09,product sales,9186.81,Income,Sales,Card,Business,Cafe
+T0921,2025-04-09,bus ticket,310.25,Expense,Transport,Cash,Personal,None
+T1099,2025-04-10,advertisement,1747.41,Expense,Marketing,Card,Business,Freelancer
+T1154,2025-04-11,monthly rent,6094.75,Expense,Rent,Bank,Personal,None
+T1037,2025-04-11,shop repair,1558.72,Expense,Maintenance,UPI,Business,Cafe
+T1426,2025-04-11,monthly rent,5168.45,Expense,Rent,UPI,Personal,None
+T0923,2025-04-12,monthly rent,8191.48,Expense,Rent,Card,Personal,None
+T1404,2025-04-12,outing,564.71,Expense,Entertainment,Cash,Personal,None
+T1314,2025-04-13,stock purchase,7519.44,Expense,Inventory,Bank,Business,Retail
+T0859,2025-04-13,customer payment,7505.0,Income,Sales,Cash,Business,Freelancer
+T0701,2025-04-13,coffee,275.4,Expense,Food,Card,Business,Salon
+T0613,2025-04-14,customer payment,8753.29,Income,Sales,UPI,Business,Cafe
+T0111,2025-04-15,raw materials,4473.24,Expense,Inventory,UPI,Business,Retail
+T1040,2025-04-16,medicine,871.55,Expense,Healthcare,Card,Personal,None
+T0683,2025-04-16,medicine,664.1,Expense,Healthcare,UPI,Personal,None
+T0302,2025-04-16,doctor visit,659.39,Expense,Healthcare,Bank,Personal,None
+T0528,2025-04-16,medicine,739.68,Expense,Healthcare,Bank,Personal,None
+T0876,2025-04-17,clothes purchase,1620.7,Expense,Shopping,Bank,Personal,None
+T1303,2025-04-20,doctor visit,710.24,Expense,Healthcare,Bank,Personal,None
+T0452,2025-04-20,doctor visit,859.41,Expense,Healthcare,Card,Personal,None
+T0966,2025-04-21,monthly rent,10073.77,Expense,Rent,Bank,Personal,None
+T0341,2025-04-21,medical test,624.8,Expense,Healthcare,Card,Personal,None
+T0109,2025-04-21,medical test,767.33,Expense,Healthcare,Bank,Personal,None
+T0611,2025-04-21,vegetables,339.81,Expense,Food,Bank,Business,Freelancer
+T1491,2025-04-21,movie ticket,450.33,Expense,Entertainment,Card,Personal,None
+T1183,2025-04-22,petrol,302.98,Expense,Transport,Bank,Personal,None
+T1113,2025-04-22,monthly rent,9252.9,Expense,Rent,UPI,Personal,None
+T1070,2025-04-23,vegetables,322.96,Expense,Food,Bank,Business,Cafe
+T1479,2025-04-24,shop repair,1680.5,Expense,Maintenance,Cash,Business,Freelancer
+T1318,2025-04-24,household items,1157.7,Expense,Shopping,Card,Personal,None
+T1378,2025-04-25,product sales,9893.19,Income,Sales,Bank,Business,Retail
+T0637,2025-04-26,clothes purchase,1406.51,Expense,Shopping,UPI,Personal,None
+T0402,2025-04-26,monthly rent,7136.9,Expense,Rent,Cash,Personal,None
+T0134,2025-04-27,electricity bill,1953.44,Expense,Electricity,UPI,Business,Freelancer
+T0160,2025-04-27,petrol,290.73,Expense,Transport,Bank,Personal,None
+T1370,2025-04-27,employee salary,10509.19,Expense,Employee Salary,Bank,Business,Cafe
+T0245,2025-04-28,movie ticket,391.97,Expense,Entertainment,Bank,Personal,None
+T0624,2025-04-29,monthly rent,9937.4,Expense,Rent,Bank,Personal,None
+T0071,2025-04-29,raw materials,7277.85,Expense,Inventory,Card,Business,Cafe
+T1095,2025-04-29,part time salary,18675.94,Income,Salary,Bank,Personal,None
+T0056,2025-04-29,equipment maintenance,2335.26,Expense,Maintenance,Card,Business,Cafe
+T1340,2025-04-30,household items,1262.58,Expense,Shopping,Card,Personal,None
+T0841,2025-04-30,monthly rent,7928.77,Expense,Rent,Cash,Personal,None
+T0136,2025-05-02,monthly rent,10231.91,Expense,Rent,Bank,Personal,None
+T1020,2025-05-02,petrol,279.85,Expense,Transport,Bank,Personal,None
+T0547,2025-05-03,clothes purchase,1352.24,Expense,Shopping,Cash,Personal,None
+T0558,2025-05-03,restaurant bill,280.33,Expense,Food,Cash,Personal,None
+T1455,2025-05-04,books,2368.85,Expense,Education,Bank,Personal,None
+T0632,2025-05-04,employee salary,15941.49,Expense,Employee Salary,Cash,Business,Cafe
+T1359,2025-05-04,monthly rent,5870.37,Expense,Rent,Cash,Personal,None
+T0031,2025-05-04,auto fare,231.84,Expense,Transport,UPI,Personal,None
+T0158,2025-05-05,books,2333.37,Expense,Education,Card,Personal,None
+T0088,2025-05-05,part time salary,17476.39,Income,Salary,Bank,Personal,None
+T1256,2025-05-06,monthly rent,6258.12,Expense,Rent,Card,Personal,None
+T1405,2025-05-06,employee salary,14741.11,Expense,Employee Salary,Cash,Business,Freelancer
+T0532,2025-05-07,monthly rent,5607.41,Expense,Rent,Bank,Personal,None
+T0999,2025-05-07,part time salary,14803.6,Income,Salary,UPI,Personal,None
+T0688,2025-05-07,vegetables,283.49,Expense,Food,Card,Personal,None
+T1247,2025-05-07,household items,1232.52,Expense,Shopping,Card,Personal,None
+T1216,2025-05-08,product purchase,8368.06,Expense,Inventory,Bank,Business,Freelancer
+T0207,2025-05-09,service revenue,9105.89,Income,Sales,Cash,Business,Retail
+T0549,2025-05-10,product purchase,7289.84,Expense,Inventory,Card,Business,Retail
+T1366,2025-05-11,raw materials,6638.34,Expense,Inventory,Bank,Business,Cafe
+T1481,2025-05-11,course fee,2429.56,Expense,Education,Cash,Personal,None
+T1431,2025-05-13,shop repair,2110.67,Expense,Maintenance,Bank,Business,Retail
+T0322,2025-05-13,grocery shopping,336.57,Expense,Food,Cash,Personal,None
+T1394,2025-05-13,household items,1255.11,Expense,Shopping,UPI,Personal,None
+T0265,2025-05-13,auto fare,248.18,Expense,Transport,Bank,Personal,None
+T1018,2025-05-13,part time salary,15062.86,Income,Salary,Bank,Personal,None
+T0600,2025-05-14,shoes,1308.19,Expense,Shopping,UPI,Personal,None
+T0878,2025-05-15,clothes purchase,1274.35,Expense,Shopping,UPI,Personal,None
+T1392,2025-05-15,electricity bill,1580.42,Expense,Electricity,Bank,Business,Freelancer
+T1168,2025-05-16,college fees,2368.23,Expense,Education,UPI,Personal,None
+T0191,2025-05-16,social media promotion,1379.44,Expense,Marketing,Card,Business,Salon
+T0525,2025-05-16,monthly salary,14233.12,Income,Salary,UPI,Personal,None
+T1339,2025-05-16,monthly rent,7441.03,Expense,Rent,Card,Personal,None
+T0529,2025-05-17,clothes purchase,1282.27,Expense,Shopping,Cash,Business,Retail
+T1014,2025-05-18,doctor visit,642.36,Expense,Healthcare,Bank,Personal,None
+T0462,2025-05-19,monthly rent,8050.78,Expense,Rent,Bank,Personal,None
+T0497,2025-05-20,monthly rent,6506.37,Expense,Rent,Bank,Personal,None
+T0572,2025-05-20,bus ticket,338.46,Expense,Transport,Cash,Business,Cafe
+T0282,2025-05-21,monthly salary,18466.53,Income,Salary,Bank,Personal,None
+T0366,2025-05-21,books,1994.73,Expense,Education,UPI,Personal,None
+T0093,2025-05-22,monthly rent,6989.04,Expense,Rent,Cash,Personal,None
+T0002,2025-05-23,equipment maintenance,1950.22,Expense,Maintenance,UPI,Business,Retail
+T0445,2025-05-24,bus ticket,198.95,Expense,Transport,UPI,Business,Salon
+T1300,2025-05-24,cab ride,275.06,Expense,Transport,Card,Personal,None
+T0335,2025-05-25,doctor visit,862.05,Expense,Healthcare,Bank,Personal,None
+T0478,2025-05-26,outing,528.01,Expense,Entertainment,Cash,Personal,None
+T0512,2025-05-26,medical test,726.7,Expense,Healthcare,Bank,Personal,None
+T1454,2025-05-26,outing,734.15,Expense,Entertainment,Bank,Personal,None
+T1436,2025-05-26,electricity bill,1891.56,Expense,Electricity,Card,Business,Retail
+T1461,2025-05-26,online shopping,1194.47,Expense,Shopping,Bank,Personal,None
+T0232,2025-05-26,food delivery,315.84,Expense,Food,Cash,Business,Retail
+T0306,2025-05-27,employee salary,12763.99,Expense,Employee Salary,UPI,Business,Retail
+T0407,2025-05-27,equipment maintenance,1615.66,Expense,Maintenance,Card,Business,Cafe
+T1227,2025-05-28,doctor visit,739.12,Expense,Healthcare,Bank,Personal,None
+T0346,2025-05-28,monthly rent,8334.15,Expense,Rent,UPI,Personal,None
+T1156,2025-05-29,monthly salary,19499.16,Income,Salary,Bank,Personal,None
+T0860,2025-05-30,clothes purchase,1364.56,Expense,Shopping,Cash,Business,Freelancer
+T0459,2025-05-30,monthly rent,7202.75,Expense,Rent,Bank,Personal,None
+T1410,2025-05-30,shop repair,1909.7,Expense,Maintenance,Card,Business,Retail
+T1259,2025-05-31,auto fare,227.01,Expense,Transport,Bank,Business,Retail
+T1205,2025-06-01,electricity bill,1815.83,Expense,Electricity,Card,Business,Salon
+T1191,2025-06-01,monthly salary,16812.97,Income,Salary,Cash,Personal,None
+T0713,2025-06-02,shop repair,1803.83,Expense,Maintenance,Cash,Business,Retail
+T1344,2025-06-02,clothes purchase,1487.54,Expense,Shopping,Bank,Personal,None
+T0348,2025-06-02,shoes,914.65,Expense,Shopping,Card,Personal,None
+T0410,2025-06-02,household items,1338.43,Expense,Shopping,Cash,Personal,None
+T1043,2025-06-02,bus ticket,310.48,Expense,Transport,UPI,Personal,None
+T1294,2025-06-03,course fee,2474.5,Expense,Education,Bank,Personal,None
+T0628,2025-06-04,auto fare,254.11,Expense,Transport,Bank,Business,Retail
+T1343,2025-06-04,monthly salary,17797.71,Income,Salary,Cash,Personal,None
+T0563,2025-06-04,monthly rent,9254.42,Expense,Rent,Cash,Personal,None
+T1184,2025-06-04,equipment maintenance,1434.62,Expense,Maintenance,Bank,Business,Retail
+T1291,2025-06-04,stock purchase,7311.29,Expense,Inventory,Card,Business,Freelancer
+T0135,2025-06-05,medicine,611.97,Expense,Healthcare,Cash,Personal,None
+T0893,2025-06-05,restaurant bill,362.37,Expense,Food,UPI,Personal,None
+T0981,2025-06-05,petrol,296.78,Expense,Transport,UPI,Business,Cafe
+T0025,2025-06-06,clothes purchase,1104.96,Expense,Shopping,Card,Personal,None
+T0948,2025-06-06,monthly rent,7003.65,Expense,Rent,UPI,Personal,None
+T0621,2025-06-07,vegetables,260.75,Expense,Food,UPI,Personal,None
+T1229,2025-06-08,college fees,2523.02,Expense,Education,Bank,Personal,None
+T0820,2025-06-08,doctor visit,873.98,Expense,Healthcare,Bank,Personal,None
+T0006,2025-06-09,movie ticket,478.93,Expense,Entertainment,UPI,Personal,None
+T0970,2025-06-10,outing,371.23,Expense,Entertainment,Card,Personal,None
+T0140,2025-06-10,part time salary,12844.33,Income,Salary,Card,Personal,None
+T1139,2025-06-11,monthly salary,18274.28,Income,Salary,UPI,Personal,None
+T1151,2025-06-11,employee salary,10269.37,Expense,Employee Salary,Cash,Business,Retail
+T0791,2025-06-13,household items,1319.73,Expense,Shopping,Card,Personal,None
+T0384,2025-06-13,medical test,663.93,Expense,Healthcare,UPI,Personal,None
+T0337,2025-06-13,part time salary,14048.27,Income,Salary,Card,Personal,None
+T0152,2025-06-14,part time salary,17528.95,Income,Salary,Bank,Personal,None
+T0774,2025-06-14,medicine,861.71,Expense,Healthcare,UPI,Personal,None
+T1193,2025-06-15,coffee,271.09,Expense,Food,Cash,Personal,None
+T1011,2025-06-15,equipment maintenance,2474.26,Expense,Maintenance,Card,Business,Cafe
+T1393,2025-06-15,raw materials,9309.8,Expense,Inventory,Bank,Business,Retail
+T0060,2025-06-15,shop repair,2351.2,Expense,Maintenance,UPI,Business,Freelancer
+T0012,2025-06-16,course fee,1969.76,Expense,Education,UPI,Personal,None
+T0349,2025-06-16,medical test,638.5,Expense,Healthcare,Card,Personal,None
+T0444,2025-06-16,monthly rent,7871.67,Expense,Rent,Bank,Personal,None
+T0888,2025-06-17,electricity bill,1683.59,Expense,Electricity,Card,Business,Freelancer
+T0994,2025-06-20,food delivery,266.68,Expense,Food,Cash,Personal,None
+T1281,2025-06-20,outing,512.02,Expense,Entertainment,Cash,Personal,None
+T0042,2025-06-20,monthly salary,17008.96,Income,Salary,Bank,Personal,None
+T0612,2025-06-20,staff payment,12374.93,Expense,Employee Salary,Bank,Business,Freelancer
+T1137,2025-06-22,equipment maintenance,2428.21,Expense,Maintenance,Cash,Business,Cafe
+T0458,2025-06-23,doctor visit,596.68,Expense,Healthcare,Bank,Personal,None
+T0179,2025-06-24,monthly rent,7618.89,Expense,Rent,Bank,Personal,None
+T0667,2025-06-24,equipment maintenance,1908.21,Expense,Maintenance,UPI,Business,Cafe
+T1160,2025-06-25,service revenue,7846.09,Income,Sales,Cash,Business,Salon
+T1243,2025-06-25,shop repair,1790.59,Expense,Maintenance,Cash,Business,Retail
+T1131,2025-06-26,stock purchase,7228.6,Expense,Inventory,Cash,Business,Retail
+T0648,2025-06-27,college fees,2128.99,Expense,Education,Cash,Personal,None
+T0578,2025-06-28,monthly rent,9110.05,Expense,Rent,Cash,Personal,None
+T0210,2025-06-28,restaurant bill,514.82,Expense,Food,UPI,Personal,None
+T1143,2025-06-28,food delivery,295.79,Expense,Food,Cash,Personal,None
+T1034,2025-06-29,restaurant bill,339.41,Expense,Food,UPI,Personal,None
+T1091,2025-06-29,stationery,2122.29,Expense,Education,Cash,Personal,None
+T0837,2025-06-29,cab ride,332.56,Expense,Transport,UPI,Personal,None
+T1176,2025-06-29,petrol,246.86,Expense,Transport,Card,Business,Cafe
+T0784,2025-06-29,petrol,288.58,Expense,Transport,Cash,Business,Salon
+T0149,2025-06-29,part time salary,18050.17,Income,Salary,Cash,Personal,None
+T0652,2025-07-01,staff payment,15034.77,Expense,Employee Salary,Cash,Business,Salon
+T0065,2025-07-01,coffee,348.46,Expense,Food,Bank,Business,Cafe
+T0465,2025-07-01,advertisement,1469.67,Expense,Marketing,Bank,Business,Salon
+T0812,2025-07-01,food delivery,279.94,Expense,Food,UPI,Personal,None
+T0763,2025-07-02,shop repair,2921.63,Expense,Maintenance,Card,Business,Retail
+T0399,2025-07-02,electricity bill,1762.89,Expense,Electricity,UPI,Business,Cafe
+T0922,2025-07-02,customer payment,6793.56,Income,Sales,Cash,Business,Retail
+T1252,2025-07-03,monthly salary,18975.58,Income,Salary,Bank,Personal,None
+T1002,2025-07-03,coffee,354.6,Expense,Food,Card,Business,Freelancer
+T1019,2025-07-04,product sales,7852.81,Income,Sales,UPI,Business,Salon
+T0775,2025-07-05,food delivery,338.03,Expense,Food,UPI,Business,Freelancer
+T0891,2025-07-06,train ticket,298.4,Expense,Transport,Bank,Personal,None
+T1053,2025-07-07,printing flyers,1633.39,Expense,Marketing,Bank,Business,Salon
+T0873,2025-07-08,shoes,920.86,Expense,Shopping,UPI,Business,Cafe
+T0979,2025-07-08,clothes purchase,875.75,Expense,Shopping,Card,Personal,None
+T0380,2025-07-09,employee salary,10681.33,Expense,Employee Salary,UPI,Business,Salon
+T0968,2025-07-10,monthly salary,21848.79,Income,Salary,UPI,Personal,None
+T0801,2025-07-11,petrol,303.91,Expense,Transport,Bank,Personal,None
+T0289,2025-07-11,bus ticket,273.15,Expense,Transport,UPI,Business,Salon
+T1073,2025-07-12,outing,506.91,Expense,Entertainment,Cash,Personal,None
+T0686,2025-07-12,monthly rent,9026.72,Expense,Rent,Cash,Personal,None
+T0887,2025-07-13,monthly rent,8840.86,Expense,Rent,Cash,Personal,None
+T0167,2025-07-13,product sales,9566.42,Income,Sales,Bank,Business,Freelancer
+T1327,2025-07-15,raw materials,5677.95,Expense,Inventory,Bank,Business,Salon
+T0078,2025-07-16,monthly rent,7569.43,Expense,Rent,Card,Personal,None
+T1476,2025-07-16,medical test,818.91,Expense,Healthcare,Cash,Personal,None
+T0360,2025-07-16,product purchase,5815.84,Expense,Inventory,Card,Business,Salon
+T1445,2025-07-17,shop repair,2143.89,Expense,Maintenance,Bank,Business,Retail
+T1105,2025-07-17,bus ticket,311.86,Expense,Transport,Cash,Personal,None
+T1125,2025-07-17,stationery,2782.14,Expense,Education,Bank,Personal,None
+T0633,2025-07-17,monthly rent,7772.47,Expense,Rent,Bank,Personal,None
+T1025,2025-07-18,subscription,655.48,Expense,Entertainment,Bank,Personal,None
+T0831,2025-07-19,books,1629.7,Expense,Education,UPI,Personal,None
+T1204,2025-07-19,coffee,333.73,Expense,Food,Bank,Personal,None
+T1066,2025-07-20,outing,399.23,Expense,Entertainment,Card,Personal,None
+T0424,2025-07-20,monthly rent,9399.06,Expense,Rent,Bank,Personal,None
+T1203,2025-07-20,monthly salary,16863.22,Income,Salary,Bank,Personal,None
+T0488,2025-07-21,medical test,590.57,Expense,Healthcare,Bank,Personal,None
+T0325,2025-07-21,shop repair,1637.83,Expense,Maintenance,Card,Business,Salon
+T1416,2025-07-22,cab ride,303.42,Expense,Transport,Card,Business,Retail
+T0904,2025-07-23,restaurant bill,373.96,Expense,Food,UPI,Personal,None
+T1287,2025-07-24,medical test,490.95,Expense,Healthcare,Bank,Personal,None
+T0313,2025-07-24,train ticket,298.63,Expense,Transport,Cash,Personal,None
+T0106,2025-07-24,online shopping,1314.09,Expense,Shopping,Bank,Business,Cafe
+T0735,2025-07-25,medical test,869.18,Expense,Healthcare,Card,Personal,None
+T0561,2025-07-25,medical test,771.58,Expense,Healthcare,Cash,Personal,None
+T0634,2025-07-26,shoes,1130.87,Expense,Shopping,UPI,Business,Salon
+T1296,2025-07-26,clothes purchase,1203.19,Expense,Shopping,Card,Personal,None
+T1158,2025-07-27,food delivery,427.25,Expense,Food,UPI,Personal,None
+T1004,2025-07-27,medicine,647.94,Expense,Healthcare,Bank,Personal,None
+T0822,2025-07-28,monthly salary,20685.76,Income,Salary,Card,Personal,None
+T1403,2025-07-30,household items,1486.45,Expense,Shopping,Bank,Business,Salon
+T1447,2025-07-30,monthly salary,14930.01,Income,Salary,Card,Personal,None
+T0623,2025-07-31,medicine,981.76,Expense,Healthcare,Bank,Personal,None
+T0403,2025-07-31,vegetables,304.29,Expense,Food,UPI,Personal,None
+T1044,2025-07-31,outing,496.53,Expense,Entertainment,Cash,Personal,None
+T0507,2025-07-31,advertisement,1340.05,Expense,Marketing,Cash,Business,Salon
+T0574,2025-08-01,part time salary,15849.27,Income,Salary,UPI,Personal,None
+T0697,2025-08-01,employee salary,13233.8,Expense,Employee Salary,UPI,Business,Salon
+T1358,2025-08-02,monthly rent,8564.2,Expense,Rent,Cash,Personal,None
+T0773,2025-08-04,printing flyers,1670.75,Expense,Marketing,Cash,Business,Cafe
+T0874,2025-08-04,bus ticket,225.79,Expense,Transport,UPI,Personal,None
+T0080,2025-08-04,outing,321.12,Expense,Entertainment,Bank,Personal,None
+T0016,2025-08-05,advertisement,1348.18,Expense,Marketing,Bank,Business,Cafe
+T0240,2025-08-05,stock purchase,7881.83,Expense,Inventory,UPI,Business,Salon
+T1373,2025-08-05,medical test,552.24,Expense,Healthcare,UPI,Personal,None
+T0417,2025-08-05,petrol,332.59,Expense,Transport,Cash,Business,Freelancer
+T0119,2025-08-06,doctor visit,884.19,Expense,Healthcare,Card,Personal,None
+T1289,2025-08-07,staff payment,10017.43,Expense,Employee Salary,UPI,Business,Salon
+T1246,2025-08-08,monthly rent,6237.53,Expense,Rent,Card,Personal,None
+T0365,2025-08-08,medical test,824.43,Expense,Healthcare,Card,Personal,None
+T0035,2025-08-08,monthly salary,18942.96,Income,Salary,Bank,Personal,None
+T0576,2025-08-09,social media promotion,902.99,Expense,Marketing,Cash,Business,Cafe
+T0339,2025-08-09,grocery shopping,326.6,Expense,Food,Card,Personal,None
+T1437,2025-08-09,monthly salary,15761.39,Income,Salary,UPI,Personal,None
+T0726,2025-08-09,course fee,2078.8,Expense,Education,UPI,Personal,None
+T0284,2025-08-09,shop repair,1554.39,Expense,Maintenance,Card,Business,Freelancer
+T0237,2025-08-09,train ticket,165.22,Expense,Transport,UPI,Business,Salon
+T1006,2025-08-11,part time salary,17668.65,Income,Salary,Bank,Personal,None
+T0394,2025-08-12,vegetables,404.22,Expense,Food,Card,Personal,None
+T0754,2025-08-12,shop repair,2379.31,Expense,Maintenance,UPI,Business,Freelancer
+T0386,2025-08-13,staff payment,12838.39,Expense,Employee Salary,Card,Business,Cafe
+T0808,2025-08-13,shoes,1119.44,Expense,Shopping,Cash,Business,Cafe
+T0087,2025-08-13,monthly salary,19218.74,Income,Salary,Cash,Personal,None
+T1155,2025-08-14,monthly salary,21376.79,Income,Salary,Bank,Personal,None
+T0753,2025-08-15,printing flyers,1236.51,Expense,Marketing,Card,Business,Salon
+T0987,2025-08-16,product sales,10588.43,Income,Sales,Cash,Business,Cafe
+T0949,2025-08-16,monthly rent,7934.36,Expense,Rent,Cash,Personal,None
+T0281,2025-08-18,auto fare,265.31,Expense,Transport,Cash,Personal,None
+T0687,2025-08-18,clothes purchase,1172.01,Expense,Shopping,Cash,Business,Cafe
+T1052,2025-08-18,doctor visit,785.58,Expense,Healthcare,Bank,Personal,None
+T0228,2025-08-18,social media promotion,1209.01,Expense,Marketing,Card,Business,Salon
+T0411,2025-08-19,household items,1381.91,Expense,Shopping,UPI,Personal,None
+T0221,2025-08-22,part time salary,23374.54,Income,Salary,Bank,Personal,None
+T0448,2025-08-22,monthly rent,6646.57,Expense,Rent,Cash,Personal,None
+T0015,2025-08-23,printing flyers,1034.27,Expense,Marketing,UPI,Business,Freelancer
+T0815,2025-08-23,staff payment,14821.65,Expense,Employee Salary,UPI,Business,Freelancer
+T0800,2025-08-24,medicine,737.26,Expense,Healthcare,Cash,Personal,None
+T0911,2025-08-27,outing,472.3,Expense,Entertainment,Cash,Personal,None
+T0011,2025-08-27,electricity bill,1649.85,Expense,Electricity,Card,Business,Salon
+T1477,2025-08-28,printing flyers,1467.34,Expense,Marketing,Bank,Business,Retail
+T0847,2025-08-29,product purchase,7189.01,Expense,Inventory,Cash,Business,Cafe
+T1335,2025-08-29,subscription,513.38,Expense,Entertainment,UPI,Personal,None
+T1275,2025-08-29,auto fare,316.77,Expense,Transport,UPI,Business,Retail
+T0092,2025-08-29,subscription,587.18,Expense,Entertainment,UPI,Personal,None
+T0200,2025-08-29,household items,972.98,Expense,Shopping,Card,Business,Freelancer
+T0307,2025-08-30,printing flyers,1844.97,Expense,Marketing,UPI,Business,Salon
+T1423,2025-08-30,equipment maintenance,1868.62,Expense,Maintenance,Card,Business,Cafe
+T0250,2025-08-30,medicine,786.79,Expense,Healthcare,Cash,Personal,None
+T1311,2025-08-30,household items,1219.48,Expense,Shopping,Card,Personal,None
+T0905,2025-08-30,social media promotion,1551.6,Expense,Marketing,Card,Business,Retail
+T0971,2025-08-30,shop repair,2046.12,Expense,Maintenance,Card,Business,Salon
+T0317,2025-08-31,food delivery,341.32,Expense,Food,Card,Business,Salon
+T0856,2025-08-31,outing,448.63,Expense,Entertainment,Cash,Personal,None
+T0184,2025-08-31,subscription,543.42,Expense,Entertainment,Card,Personal,None
+T1079,2025-08-31,raw materials,8679.27,Expense,Inventory,Card,Business,Freelancer
+T0570,2025-08-31,outing,468.36,Expense,Entertainment,Card,Personal,None
+T0285,2025-09-01,restaurant bill,420.72,Expense,Food,Bank,Personal,None
+T1033,2025-09-01,medicine,786.03,Expense,Healthcare,Card,Personal,None
+T0545,2025-09-02,train ticket,144.33,Expense,Transport,UPI,Personal,None
+T1177,2025-09-02,monthly salary,11471.92,Income,Salary,Cash,Personal,None
+T0537,2025-09-04,cab ride,219.73,Expense,Transport,UPI,Personal,None
+T0334,2025-09-05,doctor visit,643.95,Expense,Healthcare,Cash,Personal,None
+T0413,2025-09-06,subscription,361.93,Expense,Entertainment,UPI,Personal,None
+T0959,2025-09-06,clothes purchase,1350.63,Expense,Shopping,Card,Business,Salon
+T0086,2025-09-07,grocery shopping,276.54,Expense,Food,Bank,Personal,None
+T0840,2025-09-07,employee salary,12018.53,Expense,Employee Salary,Bank,Business,Freelancer
+T0404,2025-09-08,electricity bill,1815.22,Expense,Electricity,Cash,Business,Freelancer
+T0330,2025-09-08,electricity bill,2003.58,Expense,Electricity,UPI,Business,Salon
+T0461,2025-09-10,staff payment,16920.63,Expense,Employee Salary,UPI,Business,Cafe
+T0018,2025-09-10,equipment maintenance,2113.13,Expense,Maintenance,Bank,Business,Salon
+T0450,2025-09-10,petrol,210.43,Expense,Transport,Bank,Business,Salon
+T0969,2025-09-11,stock purchase,6783.94,Expense,Inventory,Bank,Business,Salon
+T0401,2025-09-11,shoes,873.43,Expense,Shopping,Cash,Personal,None
+T0534,2025-09-12,medical test,573.48,Expense,Healthcare,UPI,Personal,None
+T1331,2025-09-12,monthly salary,21046.33,Income,Salary,UPI,Personal,None
+T0908,2025-09-12,cab ride,294.92,Expense,Transport,Card,Personal,None
+T0336,2025-09-12,shoes,1192.57,Expense,Shopping,Cash,Business,Salon
+T0848,2025-09-13,social media promotion,2162.93,Expense,Marketing,UPI,Business,Cafe
+T0522,2025-09-14,clothes purchase,1344.81,Expense,Shopping,Bank,Personal,None
+T0862,2025-09-14,vegetables,221.06,Expense,Food,UPI,Personal,None
+T0899,2025-09-14,restaurant bill,370.02,Expense,Food,Bank,Business,Retail
+T0126,2025-09-15,course fee,2997.71,Expense,Education,UPI,Personal,None
+T1089,2025-09-16,doctor visit,699.14,Expense,Healthcare,Card,Personal,None
+T1308,2025-09-17,medical test,732.13,Expense,Healthcare,Card,Personal,None
+T1238,2025-09-17,medical test,660.26,Expense,Healthcare,UPI,Personal,None
+T1304,2025-09-18,food delivery,262.65,Expense,Food,Card,Business,Freelancer
+T0725,2025-09-18,college fees,2216.12,Expense,Education,Bank,Personal,None
+T0074,2025-09-18,monthly rent,10253.09,Expense,Rent,Cash,Personal,None
+T1357,2025-09-19,monthly rent,7213.41,Expense,Rent,UPI,Personal,None
+T0181,2025-09-19,employee salary,13907.75,Expense,Employee Salary,UPI,Business,Salon
+T1293,2025-09-20,product sales,8324.23,Income,Sales,UPI,Business,Freelancer
+T1111,2025-09-22,stock purchase,6598.79,Expense,Inventory,UPI,Business,Cafe
+T0653,2025-09-22,bus ticket,247.42,Expense,Transport,Bank,Business,Salon
+T0102,2025-09-24,stationery,1987.21,Expense,Education,Card,Personal,None
+T1345,2025-09-24,part time salary,19320.18,Income,Salary,UPI,Personal,None
+T1338,2025-09-24,part time salary,15601.67,Income,Salary,Bank,Personal,None
+T1190,2025-09-24,outing,412.85,Expense,Entertainment,UPI,Personal,None
+T0423,2025-09-25,monthly rent,7641.49,Expense,Rent,Cash,Personal,None
+T0381,2025-09-25,part time salary,14006.03,Income,Salary,Card,Personal,None
+T0951,2025-09-26,monthly rent,7652.62,Expense,Rent,Cash,Personal,None
+T0785,2025-09-27,bus ticket,286.2,Expense,Transport,UPI,Business,Retail
+T0828,2025-09-27,cab ride,235.53,Expense,Transport,UPI,Personal,None
+T0793,2025-09-28,restaurant bill,318.86,Expense,Food,Card,Personal,None
+T0212,2025-09-29,monthly rent,9635.21,Expense,Rent,UPI,Personal,None
+T0610,2025-09-29,auto fare,330.01,Expense,Transport,Card,Personal,None
+T0594,2025-09-30,restaurant bill,322.26,Expense,Food,Bank,Personal,None
+T0898,2025-09-30,petrol,266.87,Expense,Transport,Cash,Business,Freelancer
+T0954,2025-09-30,social media promotion,1889.82,Expense,Marketing,Bank,Business,Retail
+T1388,2025-10-02,electricity bill,2305.93,Expense,Electricity,Bank,Business,Freelancer
+T0453,2025-10-04,petrol,213.87,Expense,Transport,Bank,Personal,None
+T1226,2025-10-05,advertisement,1464.95,Expense,Marketing,Card,Business,Retail
+T0146,2025-10-06,part time salary,18822.01,Income,Salary,UPI,Personal,None
+T0892,2025-10-06,staff payment,13641.37,Expense,Employee Salary,UPI,Business,Cafe
+T0098,2025-10-07,vegetables,318.28,Expense,Food,Card,Personal,None
+T0376,2025-10-07,auto fare,224.09,Expense,Transport,Cash,Personal,None
+T1484,2025-10-08,part time salary,15313.08,Income,Salary,Card,Personal,None
+T0650,2025-10-08,part time salary,18567.73,Income,Salary,UPI,Personal,None
+T0586,2025-10-09,clothes purchase,1279.73,Expense,Shopping,Cash,Personal,None
+T0500,2025-10-09,medicine,550.8,Expense,Healthcare,Bank,Personal,None
+T0408,2025-10-09,household items,1193.61,Expense,Shopping,Bank,Personal,None
+T0915,2025-10-09,shop repair,1965.69,Expense,Maintenance,Cash,Business,Cafe
+T0833,2025-10-10,printing flyers,1228.88,Expense,Marketing,Cash,Business,Freelancer
+T1179,2025-10-11,outing,411.03,Expense,Entertainment,Bank,Personal,None
+T0059,2025-10-11,movie ticket,529.81,Expense,Entertainment,Card,Personal,None
+T0128,2025-10-11,shop repair,1796.13,Expense,Maintenance,Cash,Business,Salon
+T0662,2025-10-11,medicine,661.15,Expense,Healthcare,Cash,Personal,None
+T1042,2025-10-11,monthly salary,15137.11,Income,Salary,Card,Personal,None
+T1110,2025-10-11,electricity bill,2420.15,Expense,Electricity,UPI,Business,Freelancer
+T1147,2025-10-11,petrol,208.69,Expense,Transport,Bank,Personal,None
+T0510,2025-10-11,online shopping,1041.78,Expense,Shopping,Cash,Business,Cafe
+T1306,2025-10-12,household items,1026.89,Expense,Shopping,Card,Business,Salon
+T1297,2025-10-12,household items,1427.66,Expense,Shopping,UPI,Business,Retail
+T1163,2025-10-13,monthly rent,5999.02,Expense,Rent,Cash,Personal,None
+T0070,2025-10-13,monthly rent,7071.03,Expense,Rent,UPI,Personal,None
+T1159,2025-10-15,part time salary,19415.84,Income,Salary,Bank,Personal,None
+T0894,2025-10-16,monthly salary,19972.81,Income,Salary,Cash,Personal,None
+T0768,2025-10-16,staff payment,16484.3,Expense,Employee Salary,UPI,Business,Freelancer
+T0263,2025-10-18,shoes,510.3,Expense,Shopping,UPI,Personal,None
+T0082,2025-10-18,movie ticket,532.14,Expense,Entertainment,Cash,Personal,None
+T0817,2025-10-18,monthly rent,8384.55,Expense,Rent,Cash,Personal,None
+T0238,2025-10-18,employee salary,12919.52,Expense,Employee Salary,Cash,Business,Salon
+T1424,2025-10-19,online shopping,1039.95,Expense,Shopping,UPI,Business,Freelancer
+T0937,2025-10-19,shoes,999.82,Expense,Shopping,UPI,Personal,None
+T1149,2025-10-19,doctor visit,943.81,Expense,Healthcare,Bank,Personal,None
+T0277,2025-10-19,shoes,1268.89,Expense,Shopping,Bank,Personal,None
+T1451,2025-10-20,medicine,774.1,Expense,Healthcare,Cash,Personal,None
+T1088,2025-10-21,clothes purchase,1277.65,Expense,Shopping,Card,Personal,None
+T0361,2025-10-23,staff payment,13668.53,Expense,Employee Salary,Card,Business,Salon
+T1208,2025-10-23,monthly rent,7045.42,Expense,Rent,Cash,Personal,None
+T1074,2025-10-23,clothes purchase,942.1,Expense,Shopping,UPI,Business,Cafe
+T0776,2025-10-25,product purchase,4901.96,Expense,Inventory,Bank,Business,Retail
+T0161,2025-10-26,doctor visit,604.68,Expense,Healthcare,Bank,Personal,None
+T0023,2025-10-28,monthly salary,16700.56,Income,Salary,Card,Personal,None
+T0622,2025-10-29,employee salary,13560.8,Expense,Employee Salary,UPI,Business,Cafe
+T1383,2025-10-29,monthly rent,11106.52,Expense,Rent,Card,Personal,None
+T0733,2025-10-29,online shopping,1315.02,Expense,Shopping,Bank,Personal,None
+T1108,2025-10-29,train ticket,210.7,Expense,Transport,Card,Personal,None
+T0269,2025-10-30,auto fare,239.41,Expense,Transport,Cash,Business,Retail
+T1367,2025-10-30,bus ticket,258.72,Expense,Transport,UPI,Personal,None
+T0536,2025-10-30,customer payment,8404.43,Income,Sales,UPI,Business,Freelancer
+T0045,2025-10-31,food delivery,223.1,Expense,Food,UPI,Personal,None
+T1172,2025-10-31,medical test,770.45,Expense,Healthcare,Cash,Personal,None
+T0129,2025-10-31,shoes,1246.97,Expense,Shopping,UPI,Personal,None
+T0504,2025-11-01,coffee,334.81,Expense,Food,Card,Business,Freelancer
+T0620,2025-11-01,vegetables,316.25,Expense,Food,Bank,Personal,None
+T0165,2025-11-02,staff payment,14667.6,Expense,Employee Salary,Bank,Business,Cafe
+T0460,2025-11-03,auto fare,203.94,Expense,Transport,Card,Personal,None
+T1123,2025-11-03,train ticket,289.89,Expense,Transport,UPI,Business,Salon
+T1466,2025-11-04,petrol,287.55,Expense,Transport,Card,Personal,None
+T1023,2025-11-04,movie ticket,497.81,Expense,Entertainment,UPI,Personal,None
+T0938,2025-11-04,product sales,9395.87,Income,Sales,Card,Business,Salon
+T1096,2025-11-05,stationery,2118.76,Expense,Education,Bank,Personal,None
+T0692,2025-11-05,cab ride,314.26,Expense,Transport,Card,Personal,None
+T1057,2025-11-06,monthly rent,7963.2,Expense,Rent,Cash,Personal,None
+T0603,2025-11-06,household items,1416.75,Expense,Shopping,Bank,Personal,None
+T0382,2025-11-06,coffee,271.2,Expense,Food,Card,Personal,None
+T1377,2025-11-06,clothes purchase,1077.47,Expense,Shopping,Cash,Personal,None
+T0323,2025-11-08,subscription,426.36,Expense,Entertainment,Cash,Personal,None
+T1460,2025-11-08,monthly salary,18499.35,Income,Salary,Cash,Personal,None
+T1452,2025-11-11,shoes,1600.34,Expense,Shopping,Cash,Business,Retail
+T0670,2025-11-11,outing,598.24,Expense,Entertainment,Card,Personal,None
+T1307,2025-11-12,grocery shopping,305.54,Expense,Food,Cash,Personal,None
+T0319,2025-11-13,part time salary,17462.77,Income,Salary,Bank,Personal,None
+T0273,2025-11-13,staff payment,15117.12,Expense,Employee Salary,Bank,Business,Cafe
+T0877,2025-11-13,doctor visit,665.01,Expense,Healthcare,Cash,Personal,None
+T0543,2025-11-14,books,2355.03,Expense,Education,Card,Personal,None
+T0560,2025-11-15,monthly salary,15249.68,Income,Salary,Card,Personal,None
+T0234,2025-11-16,petrol,229.51,Expense,Transport,Cash,Business,Retail
+T0030,2025-11-16,outing,473.75,Expense,Entertainment,Bank,Personal,None
+T1494,2025-11-17,bus ticket,268.64,Expense,Transport,Bank,Business,Cafe
+T0990,2025-11-17,food delivery,305.47,Expense,Food,UPI,Personal,None
+T0492,2025-11-17,medicine,928.69,Expense,Healthcare,Cash,Personal,None
+T0046,2025-11-18,monthly salary,14362.06,Income,Salary,UPI,Personal,None
+T0533,2025-11-19,service revenue,8234.21,Income,Sales,UPI,Business,Salon
+T1411,2025-11-19,household items,1517.87,Expense,Shopping,UPI,Personal,None
+T0496,2025-11-19,grocery shopping,333.49,Expense,Food,Bank,Business,Salon
+T0933,2025-11-19,outing,369.68,Expense,Entertainment,Bank,Personal,None
+T0718,2025-11-20,monthly salary,16946.4,Income,Salary,UPI,Personal,None
+T0842,2025-11-20,subscription,560.73,Expense,Entertainment,UPI,Personal,None
+T0296,2025-11-20,equipment maintenance,1750.55,Expense,Maintenance,Card,Business,Freelancer
+T0174,2025-11-21,employee salary,13267.59,Expense,Employee Salary,Cash,Business,Retail
+T0871,2025-11-21,stock purchase,6615.69,Expense,Inventory,Bank,Business,Freelancer
+T1457,2025-11-22,monthly rent,9084.81,Expense,Rent,Bank,Personal,None
+T0571,2025-11-22,college fees,2157.13,Expense,Education,Cash,Personal,None
+T1198,2025-11-24,subscription,549.72,Expense,Entertainment,Card,Personal,None
+T0715,2025-11-25,medicine,728.37,Expense,Healthcare,Cash,Personal,None
+T0464,2025-11-25,stationery,2232.81,Expense,Education,Card,Personal,None
+T1178,2025-11-25,medical test,720.35,Expense,Healthcare,Bank,Personal,None
+T0681,2025-11-26,shop repair,2259.8,Expense,Maintenance,UPI,Business,Cafe
+T1135,2025-11-26,service revenue,7967.1,Income,Sales,Cash,Business,Retail
+T0217,2025-11-26,petrol,223.83,Expense,Transport,Card,Personal,None
+T0750,2025-11-27,doctor visit,547.65,Expense,Healthcare,Card,Personal,None
+T1356,2025-11-27,bus ticket,138.74,Expense,Transport,Bank,Business,Freelancer
+T0508,2025-11-28,raw materials,5770.62,Expense,Inventory,Card,Business,Salon
+T0997,2025-11-28,household items,1621.39,Expense,Shopping,Cash,Personal,None
+T0154,2025-11-28,monthly rent,8334.45,Expense,Rent,Bank,Personal,None
+T1355,2025-11-29,clothes purchase,1097.88,Expense,Shopping,Card,Business,Cafe
+T0855,2025-11-30,medicine,920.84,Expense,Healthcare,Card,Personal,None
+T0077,2025-12-01,medical test,744.82,Expense,Healthcare,Cash,Personal,None
+T0447,2025-12-01,doctor visit,781.72,Expense,Healthcare,Bank,Personal,None
+T1164,2025-12-02,books,1513.23,Expense,Education,UPI,Personal,None
+T1425,2025-12-02,course fee,1745.66,Expense,Education,Bank,Personal,None
+T0390,2025-12-02,employee salary,11201.97,Expense,Employee Salary,Bank,Business,Retail
+T1351,2025-12-03,train ticket,205.24,Expense,Transport,Card,Personal,None
+T0463,2025-12-04,monthly rent,6992.4,Expense,Rent,Card,Personal,None
+T0777,2025-12-05,college fees,1868.6,Expense,Education,Card,Personal,None
+T0483,2025-12-05,monthly salary,11728.85,Income,Salary,Bank,Personal,None
+T0749,2025-12-05,clothes purchase,1090.16,Expense,Shopping,Cash,Personal,None
+T0802,2025-12-05,staff payment,11338.9,Expense,Employee Salary,Cash,Business,Freelancer
+T0961,2025-12-06,books,2398.73,Expense,Education,Card,Personal,None
+T0583,2025-12-06,monthly salary,18379.36,Income,Salary,Cash,Personal,None
+T0608,2025-12-06,customer payment,6466.35,Income,Sales,Cash,Business,Salon
+T1010,2025-12-06,vegetables,274.71,Expense,Food,Cash,Business,Retail
+T0641,2025-12-06,coffee,285.63,Expense,Food,Card,Business,Freelancer
+T1120,2025-12-08,electricity bill,2140.41,Expense,Electricity,Card,Business,Retail
+T1487,2025-12-09,restaurant bill,226.39,Expense,Food,Bank,Personal,None
+T1100,2025-12-10,auto fare,276.22,Expense,Transport,Bank,Personal,None
+T1136,2025-12-10,medicine,860.59,Expense,Healthcare,Bank,Personal,None
+T0950,2025-12-11,food delivery,317.32,Expense,Food,Bank,Personal,None
+T0103,2025-12-12,electricity bill,1688.96,Expense,Electricity,Card,Business,Salon
+T1276,2025-12-12,movie ticket,512.75,Expense,Entertainment,Bank,Personal,None
+T1134,2025-12-12,electricity bill,1946.95,Expense,Electricity,Cash,Business,Salon
+T0826,2025-12-13,vegetables,383.53,Expense,Food,UPI,Business,Cafe
+T1030,2025-12-14,equipment maintenance,1631.79,Expense,Maintenance,Cash,Business,Cafe
+T0248,2025-12-14,clothes purchase,1080.94,Expense,Shopping,UPI,Personal,None
+T1036,2025-12-15,equipment maintenance,2566.64,Expense,Maintenance,Cash,Business,Salon
+T0133,2025-12-15,coffee,245.87,Expense,Food,Bank,Personal,None
+T0973,2025-12-16,household items,1410.36,Expense,Shopping,Cash,Business,Retail
+T0259,2025-12-18,bus ticket,280.77,Expense,Transport,Cash,Business,Cafe
+T0166,2025-12-20,monthly rent,8594.4,Expense,Rent,Card,Personal,None
+T0333,2025-12-20,clothes purchase,1241.71,Expense,Shopping,Card,Business,Salon
+T0324,2025-12-21,shop repair,2753.26,Expense,Maintenance,Card,Business,Salon
+T0112,2025-12-22,movie ticket,497.61,Expense,Entertainment,Card,Personal,None
+T1231,2025-12-23,movie ticket,449.83,Expense,Entertainment,Bank,Personal,None
+T0945,2025-12-23,electricity bill,2398.31,Expense,Electricity,Cash,Business,Freelancer
+T0151,2025-12-23,subscription,522.54,Expense,Entertainment,UPI,Personal,None
+T0658,2025-12-24,stationery,2140.66,Expense,Education,Card,Personal,None
+T0068,2025-12-25,books,2538.37,Expense,Education,UPI,Personal,None
+T0227,2025-12-27,books,2174.88,Expense,Education,Bank,Personal,None
+T0737,2025-12-27,monthly rent,8368.68,Expense,Rent,Bank,Personal,None
+T1241,2025-12-27,college fees,2003.28,Expense,Education,UPI,Personal,None
+T1473,2025-12-28,electricity bill,1756.58,Expense,Electricity,Cash,Business,Salon
+T1085,2025-12-28,product purchase,7303.11,Expense,Inventory,UPI,Business,Salon
+T0435,2025-12-29,monthly rent,10163.39,Expense,Rent,Card,Personal,None
+T0226,2025-12-29,electricity bill,2152.82,Expense,Electricity,Card,Business,Retail
+T1029,2025-12-29,shoes,1360.28,Expense,Shopping,UPI,Personal,None
+T0595,2025-12-30,online shopping,1453.78,Expense,Shopping,Card,Business,Cafe
+T1078,2025-12-30,monthly rent,7383.51,Expense,Rent,Bank,Personal,None
+T0723,2025-12-30,raw materials,5175.07,Expense,Inventory,UPI,Business,Salon
+T0867,2025-12-30,part time salary,17349.02,Income,Salary,UPI,Personal,None
+T1369,2025-12-30,cab ride,239.25,Expense,Transport,UPI,Personal,None
+T0577,2025-12-31,coffee,316.89,Expense,Food,Card,Personal,None
+T1274,2026-01-01,restaurant bill,286.69,Expense,Food,Cash,Personal,None
+T1397,2026-01-01,clothes purchase,927.96,Expense,Shopping,Card,Business,Retail
+T1222,2026-01-01,doctor visit,774.23,Expense,Healthcare,Bank,Personal,None
+T0211,2026-01-02,product sales,9189.67,Income,Sales,Cash,Business,Salon
+T0696,2026-01-02,product purchase,6452.59,Expense,Inventory,Bank,Business,Cafe
+T0063,2026-01-02,college fees,1721.85,Expense,Education,Card,Personal,None
+T1360,2026-01-03,printing flyers,1549.51,Expense,Marketing,Bank,Business,Cafe
+T0590,2026-01-03,part time salary,13957.43,Income,Salary,Card,Personal,None
+T0832,2026-01-04,restaurant bill,253.73,Expense,Food,UPI,Personal,None
+T0782,2026-01-04,outing,379.82,Expense,Entertainment,Bank,Personal,None
+T0420,2026-01-04,part time salary,16700.53,Income,Salary,UPI,Personal,None
+T0865,2026-01-04,doctor visit,652.45,Expense,Healthcare,UPI,Personal,None
+T0472,2026-01-04,shop repair,1171.31,Expense,Maintenance,Cash,Business,Retail
+T0538,2026-01-05,household items,1140.21,Expense,Shopping,Card,Business,Freelancer
+T0926,2026-01-05,monthly rent,5806.61,Expense,Rent,UPI,Personal,None
+T1341,2026-01-05,raw materials,7030.84,Expense,Inventory,Card,Business,Salon
+T0316,2026-01-06,petrol,260.98,Expense,Transport,Cash,Personal,None
+T0019,2026-01-06,household items,1024.78,Expense,Shopping,UPI,Personal,None
+T0343,2026-01-07,train ticket,271.46,Expense,Transport,Bank,Personal,None
+T0872,2026-01-07,equipment maintenance,1712.61,Expense,Maintenance,Cash,Business,Freelancer
+T0204,2026-01-07,subscription,594.84,Expense,Entertainment,Card,Personal,None
+T0555,2026-01-08,online shopping,1299.44,Expense,Shopping,UPI,Personal,None
+T1255,2026-01-08,advertisement,1831.47,Expense,Marketing,Bank,Business,Cafe
+T0075,2026-01-08,subscription,264.22,Expense,Entertainment,Card,Personal,None
+T0467,2026-01-09,books,2387.68,Expense,Education,UPI,Personal,None
+T1175,2026-01-10,coffee,262.74,Expense,Food,Card,Personal,None
+T0797,2026-01-10,cab ride,258.15,Expense,Transport,Card,Personal,None
+T0883,2026-01-10,shoes,1117.08,Expense,Shopping,UPI,Personal,None
+T1362,2026-01-13,monthly rent,8834.18,Expense,Rent,UPI,Personal,None
+T0108,2026-01-13,petrol,268.17,Expense,Transport,Card,Personal,None
+T1069,2026-01-14,food delivery,278.41,Expense,Food,Card,Business,Retail
+T0054,2026-01-14,part time salary,18316.68,Income,Salary,UPI,Personal,None
+T0276,2026-01-16,cab ride,281.63,Expense,Transport,UPI,Personal,None
+T0850,2026-01-16,staff payment,11305.26,Expense,Employee Salary,Cash,Business,Salon
+T1407,2026-01-17,electricity bill,1339.33,Expense,Electricity,Cash,Business,Salon
+T0581,2026-01-17,bus ticket,275.84,Expense,Transport,UPI,Business,Salon
+T0261,2026-01-17,electricity bill,1499.67,Expense,Electricity,UPI,Business,Freelancer
+T0493,2026-01-18,equipment maintenance,2027.85,Expense,Maintenance,Cash,Business,Freelancer
+T1157,2026-01-18,course fee,1883.69,Expense,Education,Card,Personal,None
+T1435,2026-01-19,monthly salary,16003.65,Income,Salary,Cash,Personal,None
+T0223,2026-01-19,employee salary,14044.09,Expense,Employee Salary,UPI,Business,Retail
+T0397,2026-01-19,electricity bill,1244.94,Expense,Electricity,Bank,Business,Freelancer
+T0178,2026-01-19,stationery,2712.52,Expense,Education,Cash,Personal,None
+T0513,2026-01-20,train ticket,248.82,Expense,Transport,Card,Personal,None
+T0819,2026-01-20,printing flyers,1522.22,Expense,Marketing,UPI,Business,Freelancer
+T1107,2026-01-20,online shopping,1360.12,Expense,Shopping,Card,Business,Retail
+T0233,2026-01-21,movie ticket,504.1,Expense,Entertainment,Card,Personal,None
+T0798,2026-01-21,customer payment,9355.58,Income,Sales,Card,Business,Freelancer
+T0415,2026-01-22,restaurant bill,322.18,Expense,Food,Cash,Business,Retail
+T0810,2026-01-23,bus ticket,218.13,Expense,Transport,Cash,Personal,None
+T0605,2026-01-23,medicine,787.91,Expense,Healthcare,Cash,Personal,None
+T0438,2026-01-24,monthly salary,12401.1,Income,Salary,UPI,Personal,None
+T0014,2026-01-24,course fee,1409.56,Expense,Education,UPI,Personal,None
+T1013,2026-01-24,electricity bill,2472.38,Expense,Electricity,Bank,Business,Retail
+T0242,2026-01-25,course fee,2105.6,Expense,Education,UPI,Personal,None
+T0007,2026-01-25,subscription,642.13,Expense,Entertainment,Card,Personal,None
+T0868,2026-01-26,monthly salary,17493.34,Income,Salary,Cash,Personal,None
+T0626,2026-01-26,monthly salary,14981.69,Income,Salary,Card,Personal,None
+T0743,2026-01-26,subscription,443.77,Expense,Entertainment,UPI,Personal,None
+T1213,2026-01-26,monthly salary,14366.33,Income,Salary,Card,Personal,None
+T1328,2026-01-27,books,2094.24,Expense,Education,Card,Personal,None
+T1450,2026-01-27,bus ticket,261.0,Expense,Transport,Cash,Personal,None
+T0067,2026-01-27,employee salary,12337.98,Expense,Employee Salary,Bank,Business,Cafe
+T0585,2026-01-27,online shopping,1265.1,Expense,Shopping,Cash,Business,Salon
+T0639,2026-01-28,employee salary,9597.59,Expense,Employee Salary,Card,Business,Retail
+T1266,2026-01-28,monthly rent,5964.25,Expense,Rent,Bank,Personal,None
+T0829,2026-01-29,electricity bill,1663.86,Expense,Electricity,Cash,Business,Salon
+T0021,2026-01-30,part time salary,20852.98,Income,Salary,UPI,Personal,None
+T0456,2026-01-30,monthly rent,6858.26,Expense,Rent,UPI,Personal,None
+T0972,2026-02-01,restaurant bill,266.73,Expense,Food,Cash,Business,Salon
+T1442,2026-02-01,monthly rent,9689.8,Expense,Rent,UPI,Personal,None
+T1361,2026-02-02,monthly rent,7977.95,Expense,Rent,Bank,Personal,None
+T0591,2026-02-02,coffee,307.92,Expense,Food,Cash,Personal,None
+T0665,2026-02-02,service revenue,7264.06,Income,Sales,Cash,Business,Salon
+T0794,2026-02-02,monthly salary,12708.06,Income,Salary,UPI,Personal,None
+T0097,2026-02-04,electricity bill,1895.94,Expense,Electricity,Cash,Business,Cafe
+T1417,2026-02-04,online shopping,1237.57,Expense,Shopping,UPI,Business,Salon
+T0290,2026-02-04,coffee,269.93,Expense,Food,Card,Business,Freelancer
+T0544,2026-02-05,auto fare,327.47,Expense,Transport,Bank,Personal,None
+T0476,2026-02-05,shoes,1170.09,Expense,Shopping,UPI,Personal,None
+T0788,2026-02-06,medicine,793.95,Expense,Healthcare,Bank,Personal,None
+T1412,2026-02-07,shoes,1347.65,Expense,Shopping,Bank,Business,Retail
+T0345,2026-02-08,subscription,457.61,Expense,Entertainment,Card,Personal,None
+T1254,2026-02-09,petrol,277.51,Expense,Transport,UPI,Personal,None
+T0363,2026-02-09,clothes purchase,1201.02,Expense,Shopping,Card,Business,Salon
+T0239,2026-02-09,restaurant bill,267.79,Expense,Food,Card,Business,Retail
+T0017,2026-02-10,staff payment,10221.13,Expense,Employee Salary,Cash,Business,Cafe
+T0418,2026-02-11,equipment maintenance,2041.64,Expense,Maintenance,Bank,Business,Salon
+T0243,2026-02-11,grocery shopping,331.63,Expense,Food,Bank,Business,Freelancer
+T0110,2026-02-11,service revenue,8221.66,Income,Sales,Cash,Business,Retail
+T1386,2026-02-14,monthly salary,17388.9,Income,Salary,UPI,Personal,None
+T0299,2026-02-14,electricity bill,2063.37,Expense,Electricity,Bank,Business,Salon
+T0858,2026-02-15,online shopping,1328.95,Expense,Shopping,Cash,Personal,None
+T0705,2026-02-15,part time salary,11876.81,Income,Salary,Bank,Personal,None
+T1317,2026-02-15,doctor visit,592.74,Expense,Healthcare,UPI,Personal,None
+T1201,2026-02-16,stationery,2198.46,Expense,Education,Card,Personal,None
+T1497,2026-02-16,monthly rent,10968.57,Expense,Rent,UPI,Personal,None
+T1448,2026-02-16,monthly salary,18241.5,Income,Salary,Card,Personal,None
+T1413,2026-02-16,equipment maintenance,2164.12,Expense,Maintenance,Card,Business,Salon
+T0342,2026-02-17,monthly rent,8350.91,Expense,Rent,Cash,Personal,None
+T0640,2026-02-17,monthly rent,6135.09,Expense,Rent,Bank,Personal,None
+T0038,2026-02-17,petrol,168.29,Expense,Transport,Cash,Business,Cafe
+T0719,2026-02-18,grocery shopping,284.1,Expense,Food,Card,Personal,None
+T1128,2026-02-20,monthly salary,14259.8,Income,Salary,Cash,Personal,None
+T0079,2026-02-20,coffee,309.02,Expense,Food,Card,Personal,None
+T0436,2026-02-20,books,2178.67,Expense,Education,Card,Personal,None
+T0036,2026-02-21,train ticket,202.86,Expense,Transport,Card,Personal,None
+T0764,2026-02-22,monthly rent,7861.67,Expense,Rent,Card,Personal,None
+T0469,2026-02-23,online shopping,1108.02,Expense,Shopping,Card,Business,Salon
+T0675,2026-02-24,staff payment,9333.1,Expense,Employee Salary,Cash,Business,Cafe
+T0356,2026-02-25,monthly salary,13522.49,Income,Salary,Cash,Personal,None
+T1228,2026-02-26,clothes purchase,1192.59,Expense,Shopping,Cash,Personal,None
+T0710,2026-02-26,auto fare,339.39,Expense,Transport,Card,Personal,None
+T0866,2026-02-26,books,1999.96,Expense,Education,Card,Personal,None
+T1021,2026-02-28,subscription,547.06,Expense,Entertainment,Cash,Personal,None
+T0422,2026-02-28,books,2829.32,Expense,Education,UPI,Personal,None
+T0980,2026-02-28,raw materials,7768.64,Expense,Inventory,Card,Business,Freelancer
+T0368,2026-02-28,monthly salary,16537.4,Income,Salary,Cash,Personal,None
+T1409,2026-02-28,employee salary,11773.97,Expense,Employee Salary,Bank,Business,Salon
+T0155,2026-02-28,subscription,526.38,Expense,Entertainment,Bank,Personal,None
+T0164,2026-03-01,medicine,625.0,Expense,Healthcare,Card,Personal,None
+T0727,2026-03-01,train ticket,260.86,Expense,Transport,Bank,Personal,None
+T0085,2026-03-01,customer payment,7120.59,Income,Sales,Bank,Business,Freelancer
+T0095,2026-03-02,monthly rent,7435.36,Expense,Rent,UPI,Personal,None
+T1395,2026-03-02,employee salary,11678.03,Expense,Employee Salary,Cash,Business,Salon
+T0387,2026-03-02,employee salary,13268.95,Expense,Employee Salary,UPI,Business,Cafe
+T0557,2026-03-03,social media promotion,1368.35,Expense,Marketing,Card,Business,Salon
+T1141,2026-03-03,employee salary,11830.48,Expense,Employee Salary,Cash,Business,Cafe
+T1430,2026-03-03,household items,1163.96,Expense,Shopping,Bank,Business,Cafe
+T1350,2026-03-03,service revenue,7996.19,Income,Sales,UPI,Business,Freelancer
+T1165,2026-03-04,food delivery,359.96,Expense,Food,UPI,Business,Freelancer
+T0974,2026-03-04,household items,1081.1,Expense,Shopping,Card,Personal,None
+T0732,2026-03-05,customer payment,6865.77,Income,Sales,Card,Business,Salon
+T1145,2026-03-05,books,2083.02,Expense,Education,UPI,Personal,None
+T0896,2026-03-07,part time salary,18426.67,Income,Salary,Bank,Personal,None
+T1186,2026-03-07,coffee,355.48,Expense,Food,Cash,Personal,None
+T0861,2026-03-08,outing,518.26,Expense,Entertainment,Card,Personal,None
+T1381,2026-03-09,online shopping,1374.48,Expense,Shopping,Bank,Personal,None
+T1420,2026-03-09,auto fare,283.77,Expense,Transport,Card,Business,Retail
+T0037,2026-03-10,grocery shopping,315.43,Expense,Food,UPI,Personal,None
+T0955,2026-03-10,course fee,2118.21,Expense,Education,Card,Personal,None
+T1166,2026-03-12,monthly salary,23746.06,Income,Salary,Bank,Personal,None
+T0816,2026-03-12,monthly salary,12087.89,Income,Salary,UPI,Personal,None
+T0702,2026-03-13,bus ticket,309.09,Expense,Transport,Cash,Business,Retail
+T0216,2026-03-13,employee salary,14207.68,Expense,Employee Salary,UPI,Business,Freelancer
+T1109,2026-03-14,social media promotion,1331.58,Expense,Marketing,UPI,Business,Salon
+T0989,2026-03-14,food delivery,291.91,Expense,Food,Bank,Personal,None
+T1017,2026-03-14,outing,441.37,Expense,Entertainment,Card,Personal,None
+T0379,2026-03-14,train ticket,362.48,Expense,Transport,UPI,Personal,None
+T1251,2026-03-15,train ticket,275.49,Expense,Transport,Card,Personal,None
+T0288,2026-03-16,movie ticket,552.95,Expense,Entertainment,Bank,Personal,None
+T0550,2026-03-16,auto fare,231.73,Expense,Transport,UPI,Personal,None
+T0474,2026-03-17,auto fare,323.97,Expense,Transport,Cash,Personal,None
+T0062,2026-03-17,doctor visit,708.83,Expense,Healthcare,UPI,Personal,None
+T1398,2026-03-17,college fees,1773.99,Expense,Education,Cash,Personal,None
+T1467,2026-03-19,subscription,650.29,Expense,Entertainment,Card,Personal,None
+T0712,2026-03-20,customer payment,8188.26,Income,Sales,Bank,Business,Freelancer
+T1374,2026-03-21,vegetables,215.71,Expense,Food,UPI,Personal,None
+T0176,2026-03-21,petrol,298.71,Expense,Transport,Card,Business,Freelancer
+T0685,2026-03-21,household items,955.52,Expense,Shopping,Card,Business,Salon
+T1072,2026-03-22,household items,1330.19,Expense,Shopping,Cash,Personal,None
+T1067,2026-03-22,advertisement,1150.44,Expense,Marketing,UPI,Business,Retail
+T0073,2026-03-23,train ticket,258.32,Expense,Transport,Cash,Personal,None
+T0247,2026-03-23,train ticket,237.77,Expense,Transport,Card,Personal,None
+T0446,2026-03-24,auto fare,291.34,Expense,Transport,Bank,Personal,None
+T1449,2026-03-24,food delivery,371.76,Expense,Food,Card,Personal,None
+T1365,2026-03-24,part time salary,20053.82,Income,Salary,Cash,Personal,None
+T1391,2026-03-25,course fee,2328.01,Expense,Education,Bank,Personal,None
+T1253,2026-03-25,bus ticket,166.69,Expense,Transport,Cash,Personal,None
+T1401,2026-03-25,cab ride,211.0,Expense,Transport,UPI,Business,Retail
+T0271,2026-03-25,subscription,629.71,Expense,Entertainment,Cash,Personal,None
+T0988,2026-03-26,staff payment,14474.07,Expense,Employee Salary,Cash,Business,Salon
+T0145,2026-03-26,medical test,767.64,Expense,Healthcare,Bank,Personal,None
+T0253,2026-03-27,part time salary,22802.8,Income,Salary,Card,Personal,None
+T0993,2026-03-27,doctor visit,700.71,Expense,Healthcare,Bank,Personal,None
+T0627,2026-03-27,course fee,1767.02,Expense,Education,UPI,Personal,None
+T0530,2026-03-27,books,1800.03,Expense,Education,Bank,Personal,None
+T0189,2026-03-28,subscription,423.79,Expense,Entertainment,Cash,Personal,None
+T0355,2026-03-28,household items,1220.81,Expense,Shopping,Cash,Personal,None
+T0520,2026-03-28,monthly rent,9082.0,Expense,Rent,Cash,Personal,None
+T1194,2026-03-28,online shopping,1295.51,Expense,Shopping,UPI,Personal,None
+T0182,2026-03-29,raw materials,5779.03,Expense,Inventory,Card,Business,Freelancer
+T0081,2026-03-29,shop repair,1920.92,Expense,Maintenance,UPI,Business,Freelancer
+T1114,2026-03-29,bus ticket,283.2,Expense,Transport,UPI,Business,Retail
+T1007,2026-03-29,restaurant bill,352.98,Expense,Food,Card,Personal,None
+T0900,2026-03-30,restaurant bill,259.3,Expense,Food,Bank,Personal,None
+T0644,2026-03-30,advertisement,1094.15,Expense,Marketing,Bank,Business,Salon
+T0272,2026-03-31,monthly salary,12235.49,Income,Salary,Cash,Personal,None
+T0717,2026-03-31,staff payment,12757.01,Expense,Employee Salary,Bank,Business,Retail
+T0309,2026-03-31,household items,1345.63,Expense,Shopping,Card,Business,Salon
+T1035,2026-03-31,monthly salary,15064.94,Income,Salary,Cash,Personal,None
+T1475,2026-04-01,coffee,261.05,Expense,Food,Card,Personal,None
+T1152,2026-04-01,outing,306.19,Expense,Entertainment,Cash,Personal,None
+T0314,2026-04-01,advertisement,1719.65,Expense,Marketing,UPI,Business,Salon
+T1062,2026-04-01,monthly rent,3898.1,Expense,Rent,UPI,Personal,None
+T0783,2026-04-02,doctor visit,783.52,Expense,Healthcare,UPI,Personal,None
+T1003,2026-04-02,clothes purchase,1238.15,Expense,Shopping,Cash,Personal,None
+T1428,2026-04-02,monthly rent,6411.38,Expense,Rent,Card,Personal,None
+T0825,2026-04-03,online shopping,1126.77,Expense,Shopping,Bank,Business,Retail
+T1422,2026-04-05,vegetables,362.69,Expense,Food,Card,Personal,None
+T0746,2026-04-05,petrol,226.04,Expense,Transport,Cash,Personal,None
+T1196,2026-04-05,shoes,1322.12,Expense,Shopping,UPI,Personal,None
+T0283,2026-04-05,bus ticket,334.23,Expense,Transport,Card,Personal,None
+T1098,2026-04-05,subscription,320.16,Expense,Entertainment,UPI,Personal,None
+T0807,2026-04-05,part time salary,17159.74,Income,Salary,Cash,Personal,None
+T0471,2026-04-05,staff payment,11881.13,Expense,Employee Salary,UPI,Business,Freelancer
+T0454,2026-04-05,monthly rent,8725.83,Expense,Rent,UPI,Personal,None
+T0916,2026-04-06,medical test,770.16,Expense,Healthcare,Card,Personal,None
+T0321,2026-04-06,movie ticket,508.73,Expense,Entertainment,Cash,Personal,None
+T0257,2026-04-06,service revenue,10233.7,Income,Sales,Bank,Business,Salon
+T0573,2026-04-06,monthly rent,8470.78,Expense,Rent,Card,Personal,None
+T0414,2026-04-06,bus ticket,319.8,Expense,Transport,Card,Business,Cafe
+T0117,2026-04-07,part time salary,16396.91,Income,Salary,Card,Personal,None
+T0279,2026-04-07,grocery shopping,307.82,Expense,Food,Bank,Business,Freelancer
+T0137,2026-04-07,stock purchase,5869.93,Expense,Inventory,UPI,Business,Freelancer
+T0779,2026-04-07,medical test,723.51,Expense,Healthcare,Cash,Personal,None
+T0214,2026-04-08,food delivery,339.64,Expense,Food,Card,Personal,None
+T1319,2026-04-08,shoes,1090.6,Expense,Shopping,Cash,Personal,None
+T1181,2026-04-08,train ticket,268.42,Expense,Transport,UPI,Business,Cafe
+T0255,2026-04-08,outing,363.26,Expense,Entertainment,UPI,Personal,None
+T0991,2026-04-08,restaurant bill,315.4,Expense,Food,Bank,Personal,None
+T0722,2026-04-09,college fees,1488.16,Expense,Education,Card,Personal,None
+T0936,2026-04-09,monthly rent,7277.04,Expense,Rent,UPI,Personal,None
+T1498,2026-04-10,monthly rent,9740.05,Expense,Rent,Card,Personal,None
+T0219,2026-04-10,monthly rent,7301.08,Expense,Rent,UPI,Personal,None
+T1326,2026-04-10,employee salary,8055.2,Expense,Employee Salary,Cash,Business,Retail
+T0546,2026-04-10,coffee,260.39,Expense,Food,Cash,Personal,None
+T0917,2026-04-10,monthly rent,8875.37,Expense,Rent,UPI,Personal,None
+T0998,2026-04-11,subscription,557.68,Expense,Entertainment,Cash,Personal,None
+T0195,2026-04-11,medical test,756.19,Expense,Healthcare,Bank,Personal,None
+T0375,2026-04-11,shop repair,2775.15,Expense,Maintenance,Bank,Business,Freelancer
+T0044,2026-04-11,monthly salary,15605.72,Income,Salary,Cash,Personal,None
+T1051,2026-04-12,part time salary,14642.08,Income,Salary,Cash,Personal,None
+T0183,2026-04-13,customer payment,6726.99,Income,Sales,UPI,Business,Freelancer
+T0700,2026-04-13,stock purchase,6605.9,Expense,Inventory,UPI,Business,Salon
+T1347,2026-04-14,clothes purchase,661.86,Expense,Shopping,Card,Personal,None
+T1189,2026-04-14,shoes,1346.29,Expense,Shopping,Cash,Personal,None
+T0377,2026-04-15,shoes,1417.35,Expense,Shopping,Card,Business,Retail
+T0052,2026-04-15,cab ride,241.98,Expense,Transport,Cash,Business,Retail
+T0215,2026-04-15,vegetables,286.75,Expense,Food,Bank,Business,Retail
+T1038,2026-04-16,bus ticket,191.47,Expense,Transport,Card,Personal,None
+T0762,2026-04-16,grocery shopping,310.68,Expense,Food,UPI,Business,Retail
+T0940,2026-04-17,shoes,1100.62,Expense,Shopping,Card,Personal,None
+T1230,2026-04-17,bus ticket,363.45,Expense,Transport,Bank,Business,Cafe
+T0426,2026-04-17,movie ticket,623.18,Expense,Entertainment,Cash,Personal,None
+T1055,2026-04-18,raw materials,6156.46,Expense,Inventory,Cash,Business,Salon
+T0274,2026-04-18,electricity bill,1803.32,Expense,Electricity,Cash,Business,Freelancer
+T1101,2026-04-18,service revenue,9830.35,Income,Sales,Card,Business,Cafe
+T0468,2026-04-18,customer payment,9469.59,Income,Sales,UPI,Business,Freelancer
+T0040,2026-04-19,train ticket,269.21,Expense,Transport,UPI,Personal,None
+T0995,2026-04-20,employee salary,10246.35,Expense,Employee Salary,Cash,Business,Retail
+T1170,2026-04-20,electricity bill,2076.51,Expense,Electricity,Bank,Business,Cafe
+T0332,2026-04-21,shoes,1027.16,Expense,Shopping,Card,Personal,None
+T0252,2026-04-21,staff payment,14565.19,Expense,Employee Salary,Cash,Business,Salon
+T0562,2026-04-21,monthly salary,22663.94,Income,Salary,Cash,Personal,None
+T1050,2026-04-22,train ticket,324.59,Expense,Transport,UPI,Personal,None
+T0419,2026-04-23,outing,606.14,Expense,Entertainment,Card,Personal,None
+T0318,2026-04-24,shop repair,1888.3,Expense,Maintenance,UPI,Business,Cafe
+T0885,2026-04-26,part time salary,18525.22,Income,Salary,Card,Personal,None
+T1084,2026-04-26,part time salary,22667.94,Income,Salary,Bank,Personal,None
+T0421,2026-04-26,printing flyers,2056.4,Expense,Marketing,Card,Business,Cafe
+T1332,2026-04-26,subscription,609.69,Expense,Entertainment,Bank,Personal,None
+T0668,2026-04-28,medical test,931.86,Expense,Healthcare,Cash,Personal,None
+T1130,2026-04-28,restaurant bill,321.99,Expense,Food,UPI,Business,Cafe
+T0162,2026-04-29,household items,1398.55,Expense,Shopping,Cash,Personal,None
+T0875,2026-04-30,vegetables,302.19,Expense,Food,UPI,Personal,None
+T1432,2026-04-30,shoes,1404.87,Expense,Shopping,UPI,Personal,None
+T1026,2026-05-01,online shopping,1321.21,Expense,Shopping,Bank,Business,Freelancer
+T1097,2026-05-01,monthly rent,8113.23,Expense,Rent,Card,Personal,None
+T1406,2026-05-01,clothes purchase,1058.13,Expense,Shopping,Card,Personal,None
+T1199,2026-05-01,shoes,1274.37,Expense,Shopping,UPI,Business,Freelancer
+T0769,2026-05-01,books,1907.36,Expense,Education,Bank,Personal,None
+T0656,2026-05-01,online shopping,1238.06,Expense,Shopping,Card,Business,Retail
+T0090,2026-05-02,course fee,2348.63,Expense,Education,Bank,Personal,None
+T1210,2026-05-02,shop repair,2629.85,Expense,Maintenance,Bank,Business,Salon
+T1440,2026-05-02,household items,1387.04,Expense,Shopping,Bank,Business,Cafe
+T0845,2026-05-03,course fee,2214.42,Expense,Education,Cash,Personal,None
+T0213,2026-05-03,subscription,585.86,Expense,Entertainment,UPI,Personal,None
+T0527,2026-05-05,monthly rent,5656.34,Expense,Rent,UPI,Personal,None
+T1118,2026-05-05,cab ride,257.3,Expense,Transport,Cash,Personal,None
+T0416,2026-05-06,outing,432.64,Expense,Entertainment,UPI,Personal,None
+T1200,2026-05-06,shoes,1525.79,Expense,Shopping,UPI,Business,Retail
+T1169,2026-05-07,clothes purchase,1356.14,Expense,Shopping,Bank,Business,Freelancer
+T0952,2026-05-08,part time salary,17545.6,Income,Salary,Cash,Personal,None
+T0192,2026-05-09,product purchase,7886.7,Expense,Inventory,Bank,Business,Salon
+T0661,2026-05-09,medical test,657.61,Expense,Healthcare,Card,Personal,None
+T0882,2026-05-09,train ticket,235.16,Expense,Transport,Card,Personal,None
+T0943,2026-05-10,cab ride,290.43,Expense,Transport,Card,Personal,None
+T0477,2026-05-10,monthly rent,8830.24,Expense,Rent,UPI,Personal,None
+T1236,2026-05-11,grocery shopping,393.69,Expense,Food,UPI,Business,Cafe
+T1382,2026-05-12,monthly salary,15050.9,Income,Salary,Cash,Personal,None
+T0646,2026-05-12,advertisement,1426.36,Expense,Marketing,Cash,Business,Retail
+T0913,2026-05-12,equipment maintenance,2089.78,Expense,Maintenance,Cash,Business,Salon
+T1295,2026-05-13,monthly rent,8117.83,Expense,Rent,UPI,Personal,None
+T0268,2026-05-13,online shopping,909.65,Expense,Shopping,UPI,Personal,None
+T1180,2026-05-13,train ticket,208.35,Expense,Transport,Card,Personal,None
+T1399,2026-05-14,outing,608.04,Expense,Entertainment,UPI,Personal,None
+T0799,2026-05-14,vegetables,305.55,Expense,Food,Cash,Business,Cafe
+T0758,2026-05-14,course fee,2221.53,Expense,Education,UPI,Personal,None
+T1269,2026-05-15,staff payment,10845.06,Expense,Employee Salary,Cash,Business,Freelancer
+T0026,2026-05-16,outing,509.98,Expense,Entertainment,Cash,Personal,None
+T0678,2026-05-17,cab ride,342.01,Expense,Transport,Bank,Business,Cafe
+T1112,2026-05-19,product sales,8659.48,Income,Sales,Bank,Business,Freelancer
+T0643,2026-05-19,petrol,247.85,Expense,Transport,Card,Business,Cafe
+T1268,2026-05-19,medical test,614.02,Expense,Healthcare,Bank,Personal,None
+T1313,2026-05-19,monthly rent,10001.9,Expense,Rent,Bank,Personal,None
+T0985,2026-05-19,online shopping,1224.21,Expense,Shopping,Cash,Personal,None
+T1249,2026-05-21,doctor visit,764.19,Expense,Healthcare,Card,Personal,None
+T1346,2026-05-22,subscription,366.36,Expense,Entertainment,Bank,Personal,None
+T0517,2026-05-22,doctor visit,799.45,Expense,Healthcare,Cash,Personal,None
+T0340,2026-05-22,part time salary,14825.74,Income,Salary,UPI,Personal,None
+T1093,2026-05-23,electricity bill,2035.75,Expense,Electricity,Bank,Business,Freelancer
+T1167,2026-05-23,vegetables,379.75,Expense,Food,Cash,Personal,None
+T1364,2026-05-23,auto fare,214.46,Expense,Transport,Bank,Personal,None
+T0548,2026-05-24,shop repair,1926.9,Expense,Maintenance,Card,Business,Salon
+T0551,2026-05-24,movie ticket,507.79,Expense,Entertainment,Bank,Personal,None
+T1282,2026-05-24,auto fare,252.86,Expense,Transport,Card,Business,Cafe
+T1301,2026-05-24,customer payment,7331.2,Income,Sales,Card,Business,Retail
+T0338,2026-05-25,monthly rent,7537.2,Expense,Rent,Cash,Personal,None
+T1148,2026-05-25,grocery shopping,225.2,Expense,Food,Card,Personal,None
+T1260,2026-05-25,clothes purchase,1212.7,Expense,Shopping,UPI,Personal,None
+T1005,2026-05-25,equipment maintenance,2251.36,Expense,Maintenance,Cash,Business,Retail
+T0695,2026-05-25,course fee,2379.53,Expense,Education,Cash,Personal,None
+T0857,2026-05-26,monthly rent,6801.41,Expense,Rent,Card,Personal,None
+T1144,2026-05-27,auto fare,265.88,Expense,Transport,Card,Personal,None
+T0311,2026-05-27,auto fare,249.81,Expense,Transport,Card,Personal,None
+T0673,2026-05-28,monthly rent,7506.53,Expense,Rent,Bank,Personal,None
+T0024,2026-05-28,equipment maintenance,1487.09,Expense,Maintenance,Cash,Business,Retail
+T0258,2026-05-29,vegetables,265.28,Expense,Food,UPI,Personal,None
+T0789,2026-05-29,monthly rent,7898.96,Expense,Rent,UPI,Personal,None
+T0984,2026-05-30,employee salary,12392.65,Expense,Employee Salary,Bank,Business,Salon
+T0170,2026-05-30,printing flyers,1296.49,Expense,Marketing,UPI,Business,Retail
+T1446,2026-05-30,bus ticket,229.52,Expense,Transport,Card,Business,Cafe
+T0280,2026-05-30,monthly rent,7445.15,Expense,Rent,Card,Personal,None
+T0767,2026-05-30,medical test,728.71,Expense,Healthcare,UPI,Personal,None
+T0838,2026-05-31,cab ride,213.28,Expense,Transport,Card,Personal,None
+T0932,2026-06-01,household items,1639.8,Expense,Shopping,Card,Personal,None
+T1244,2026-06-01,employee salary,10216.8,Expense,Employee Salary,Bank,Business,Salon
+T0058,2026-06-02,grocery shopping,287.08,Expense,Food,Bank,Personal,None
+T0430,2026-06-02,food delivery,207.76,Expense,Food,Bank,Personal,None
+T0714,2026-06-02,employee salary,13398.06,Expense,Employee Salary,Bank,Business,Cafe
+T0752,2026-06-02,monthly rent,6053.57,Expense,Rent,Card,Personal,None
+T0541,2026-06-03,monthly rent,9203.4,Expense,Rent,Bank,Personal,None
+T1270,2026-06-03,doctor visit,896.5,Expense,Healthcare,Bank,Personal,None
+T0053,2026-06-03,movie ticket,439.08,Expense,Entertainment,Cash,Personal,None
+T0350,2026-06-04,equipment maintenance,1923.16,Expense,Maintenance,Bank,Business,Freelancer
+T0967,2026-06-05,train ticket,228.34,Expense,Transport,UPI,Business,Salon
+T0720,2026-06-05,part time salary,16330.87,Income,Salary,Card,Personal,None
+T0047,2026-06-05,clothes purchase,1123.43,Expense,Shopping,UPI,Personal,None
+T1349,2026-06-05,service revenue,6283.02,Income,Sales,Cash,Business,Retail
+T1456,2026-06-05,electricity bill,1229.51,Expense,Electricity,UPI,Business,Retail
+T1056,2026-06-05,auto fare,228.57,Expense,Transport,UPI,Personal,None
+T0475,2026-06-07,equipment maintenance,2592.19,Expense,Maintenance,Card,Business,Cafe
+T1368,2026-06-07,train ticket,216.32,Expense,Transport,Card,Personal,None
+T0694,2026-06-08,bus ticket,288.83,Expense,Transport,UPI,Business,Salon
+T0851,2026-06-08,books,1908.84,Expense,Education,UPI,Personal,None
+T0660,2026-06-08,printing flyers,1461.02,Expense,Marketing,UPI,Business,Salon
+T0699,2026-06-08,auto fare,303.24,Expense,Transport,Cash,Personal,None
+T1418,2026-06-08,subscription,524.17,Expense,Entertainment,Cash,Personal,None
+T0278,2026-06-10,monthly rent,7135.69,Expense,Rent,Cash,Personal,None
+T0392,2026-06-10,food delivery,330.92,Expense,Food,Bank,Personal,None
+T0509,2026-06-11,train ticket,262.27,Expense,Transport,UPI,Business,Cafe
+T0747,2026-06-11,vegetables,314.22,Expense,Food,Card,Personal,None
+T1174,2026-06-12,social media promotion,1483.1,Expense,Marketing,Bank,Business,Retail
+T0559,2026-06-13,electricity bill,1927.8,Expense,Electricity,Card,Business,Retail
+T0806,2026-06-14,grocery shopping,287.08,Expense,Food,Cash,Business,Salon
+T1342,2026-06-14,shoes,1225.67,Expense,Shopping,Bank,Personal,None
+T0663,2026-06-14,coffee,302.21,Expense,Food,Cash,Business,Freelancer
+T1485,2026-06-14,customer payment,8670.36,Income,Sales,Bank,Business,Retail
+T0834,2026-06-15,bus ticket,224.07,Expense,Transport,Card,Personal,None
+T0357,2026-06-16,subscription,498.33,Expense,Entertainment,Bank,Personal,None
+T1492,2026-06-17,bus ticket,379.72,Expense,Transport,Bank,Business,Freelancer
+T0636,2026-06-17,food delivery,213.45,Expense,Food,Bank,Personal,None
+T0479,2026-06-18,monthly salary,25644.28,Income,Salary,Bank,Personal,None
+T0115,2026-06-19,stock purchase,6596.73,Expense,Inventory,Bank,Business,Freelancer
+T1290,2026-06-19,monthly salary,10105.91,Income,Salary,Cash,Personal,None
+T1162,2026-06-19,stationery,3036.59,Expense,Education,Bank,Personal,None
+T0814,2026-06-19,food delivery,314.76,Expense,Food,Bank,Personal,None
+T0811,2026-06-20,shop repair,1932.73,Expense,Maintenance,UPI,Business,Freelancer
+T1082,2026-06-20,train ticket,243.65,Expense,Transport,UPI,Business,Cafe
+T1000,2026-06-21,equipment maintenance,2206.13,Expense,Maintenance,Bank,Business,Cafe
+T0947,2026-06-21,shoes,888.62,Expense,Shopping,Cash,Personal,None
+T1015,2026-06-22,college fees,2821.82,Expense,Education,UPI,Personal,None
+T0358,2026-06-23,household items,1161.35,Expense,Shopping,Card,Personal,None
+T0171,2026-06-23,vegetables,255.33,Expense,Food,Cash,Business,Cafe
+T0388,2026-06-23,movie ticket,668.86,Expense,Entertainment,UPI,Personal,None
+T0852,2026-06-23,staff payment,11250.18,Expense,Employee Salary,Bank,Business,Retail
+T0599,2026-06-24,subscription,460.01,Expense,Entertainment,Cash,Personal,None
+T1387,2026-06-25,subscription,617.16,Expense,Entertainment,UPI,Personal,None
+T0489,2026-06-25,advertisement,1955.53,Expense,Marketing,Bank,Business,Freelancer
+T1092,2026-06-25,social media promotion,1489.95,Expense,Marketing,Cash,Business,Retail
+T0566,2026-06-27,electricity bill,1667.78,Expense,Electricity,Cash,Business,Freelancer
+T1224,2026-06-27,petrol,279.37,Expense,Transport,UPI,Business,Cafe
+T1408,2026-06-27,books,2731.02,Expense,Education,Bank,Personal,None
+T1146,2026-06-27,printing flyers,1504.21,Expense,Marketing,Cash,Business,Cafe
+T0249,2026-06-28,outing,658.89,Expense,Entertainment,Cash,Personal,None
+T0729,2026-06-28,equipment maintenance,1805.69,Expense,Maintenance,Cash,Business,Freelancer
+T0929,2026-06-29,books,2755.86,Expense,Education,Cash,Personal,None
+T1486,2026-06-30,vegetables,355.03,Expense,Food,Cash,Personal,None
+T0689,2026-07-02,grocery shopping,342.9,Expense,Food,UPI,Business,Retail
+T1121,2026-07-02,printing flyers,1798.49,Expense,Marketing,Card,Business,Retail
+T0372,2026-07-02,vegetables,331.25,Expense,Food,Cash,Business,Cafe
+T0630,2026-07-03,staff payment,14961.93,Expense,Employee Salary,Card,Business,Cafe
+T0127,2026-07-03,online shopping,1006.59,Expense,Shopping,Bank,Business,Cafe
+T0039,2026-07-04,monthly rent,6087.41,Expense,Rent,Card,Personal,None
+T1027,2026-07-04,employee salary,12585.51,Expense,Employee Salary,Card,Business,Freelancer
+T0839,2026-07-05,stock purchase,8044.05,Expense,Inventory,Bank,Business,Freelancer
+T0761,2026-07-05,electricity bill,1613.49,Expense,Electricity,UPI,Business,Retail
+T1265,2026-07-08,vegetables,313.27,Expense,Food,UPI,Personal,None
+T0880,2026-07-08,shop repair,2427.82,Expense,Maintenance,Cash,Business,Freelancer
+T0757,2026-07-08,food delivery,330.99,Expense,Food,Bank,Business,Salon
+T0564,2026-07-09,coffee,286.16,Expense,Food,UPI,Personal,None
+T0741,2026-07-09,monthly salary,11032.6,Income,Salary,Cash,Personal,None
+T0502,2026-07-11,advertisement,2015.54,Expense,Marketing,Bank,Business,Retail
+T0787,2026-07-11,shop repair,2300.21,Expense,Maintenance,Card,Business,Freelancer
+T1060,2026-07-12,household items,1143.28,Expense,Shopping,UPI,Business,Retail
+T0143,2026-07-12,shoes,870.55,Expense,Shopping,Cash,Personal,None
+T0770,2026-07-13,shoes,1624.64,Expense,Shopping,Card,Personal,None
+T0503,2026-07-14,monthly rent,5986.06,Expense,Rent,Cash,Personal,None
+T0293,2026-07-14,household items,1095.05,Expense,Shopping,Bank,Personal,None
+T0539,2026-07-14,employee salary,14764.16,Expense,Employee Salary,UPI,Business,Retail
+T0427,2026-07-14,food delivery,251.2,Expense,Food,UPI,Personal,None
+T0359,2026-07-14,medical test,775.93,Expense,Healthcare,Bank,Personal,None
+T0616,2026-07-15,cab ride,266.05,Expense,Transport,Bank,Business,Salon
+T0691,2026-07-15,online shopping,1145.41,Expense,Shopping,UPI,Personal,None
+T1438,2026-07-15,vegetables,391.95,Expense,Food,Bank,Personal,None
+T0962,2026-07-16,clothes purchase,1518.08,Expense,Shopping,Bank,Personal,None
+T0157,2026-07-17,doctor visit,979.62,Expense,Healthcare,Bank,Personal,None
+T0029,2026-07-17,monthly rent,7135.08,Expense,Rent,Cash,Personal,None
+T0903,2026-07-17,doctor visit,737.13,Expense,Healthcare,Card,Personal,None
+T0153,2026-07-18,auto fare,228.17,Expense,Transport,Card,Personal,None
+T0125,2026-07-18,part time salary,18242.97,Income,Salary,Card,Personal,None
+T0315,2026-07-18,medicine,905.66,Expense,Healthcare,Cash,Personal,None
+T0425,2026-07-18,printing flyers,1674.25,Expense,Marketing,Bank,Business,Salon
+T0344,2026-07-18,petrol,236.28,Expense,Transport,UPI,Personal,None
+T0716,2026-07-18,electricity bill,2157.47,Expense,Electricity,Bank,Business,Cafe
+T0159,2026-07-19,monthly rent,6284.52,Expense,Rent,Cash,Personal,None
+T0009,2026-07-20,subscription,457.75,Expense,Entertainment,Cash,Personal,None
+T0939,2026-07-21,clothes purchase,1278.76,Expense,Shopping,UPI,Personal,None
+T0556,2026-07-21,electricity bill,1666.55,Expense,Electricity,Cash,Business,Cafe
+T0131,2026-07-21,household items,883.08,Expense,Shopping,UPI,Personal,None
+T1459,2026-07-22,cab ride,320.36,Expense,Transport,Cash,Business,Cafe
+T0495,2026-07-23,medicine,934.39,Expense,Healthcare,Cash,Personal,None
+T1462,2026-07-23,vegetables,237.01,Expense,Food,Card,Personal,None
+T1212,2026-07-24,online shopping,1072.21,Expense,Shopping,Cash,Personal,None
+T0748,2026-07-24,shoes,1058.44,Expense,Shopping,UPI,Personal,None
+T1396,2026-07-25,coffee,314.11,Expense,Food,Card,Personal,None
+T1400,2026-07-25,clothes purchase,1080.15,Expense,Shopping,UPI,Personal,None
+T0930,2026-07-26,electricity bill,1778.7,Expense,Electricity,Bank,Business,Retail
+T0457,2026-07-27,service revenue,8172.79,Income,Sales,Bank,Business,Cafe
+T0835,2026-07-27,printing flyers,1490.64,Expense,Marketing,Cash,Business,Salon
+T0823,2026-07-27,doctor visit,1036.79,Expense,Healthcare,Card,Personal,None
+T0362,2026-07-28,product purchase,8718.6,Expense,Inventory,Bank,Business,Salon
+T0064,2026-07-28,electricity bill,1412.43,Expense,Electricity,Cash,Business,Cafe
+T0953,2026-07-29,books,1665.65,Expense,Education,UPI,Personal,None
+T1207,2026-07-29,part time salary,14415.08,Income,Salary,Bank,Personal,None
+T0412,2026-07-30,monthly rent,6380.52,Expense,Rent,Bank,Personal,None
+T1402,2026-07-30,petrol,285.12,Expense,Transport,UPI,Personal,None
+T0935,2026-07-31,monthly rent,8633.62,Expense,Rent,Card,Personal,None
+T0638,2026-07-31,stock purchase,6923.51,Expense,Inventory,Card,Business,Salon
+T0597,2026-07-31,employee salary,11892.78,Expense,Employee Salary,Bank,Business,Salon
+T1028,2026-08-02,social media promotion,1532.41,Expense,Marketing,Card,Business,Retail
+T0821,2026-08-02,medical test,665.05,Expense,Healthcare,Bank,Personal,None
+T0780,2026-08-03,outing,555.86,Expense,Entertainment,Cash,Personal,None
+T1219,2026-08-03,medical test,623.07,Expense,Healthcare,Bank,Personal,None
+T0501,2026-08-03,employee salary,14583.9,Expense,Employee Salary,Card,Business,Retail
+T0518,2026-08-03,social media promotion,1236.06,Expense,Marketing,UPI,Business,Retail
+T0186,2026-08-03,coffee,343.07,Expense,Food,Cash,Business,Freelancer
+T0440,2026-08-03,petrol,257.4,Expense,Transport,Cash,Business,Retail
+T0914,2026-08-04,outing,641.97,Expense,Entertainment,Bank,Personal,None
+T1285,2026-08-04,employee salary,10731.52,Expense,Employee Salary,Card,Business,Freelancer
+T0552,2026-08-04,shoes,1190.67,Expense,Shopping,UPI,Personal,None
+T0378,2026-08-05,service revenue,8608.35,Income,Sales,Bank,Business,Cafe
+T0708,2026-08-06,shoes,1611.93,Expense,Shopping,UPI,Business,Freelancer
+T0942,2026-08-08,college fees,2487.64,Expense,Education,Card,Personal,None
+T1322,2026-08-08,food delivery,332.98,Expense,Food,Cash,Personal,None
+T1279,2026-08-08,train ticket,268.99,Expense,Transport,UPI,Personal,None
+T1115,2026-08-09,staff payment,12838.44,Expense,Employee Salary,Cash,Business,Retail
+T1444,2026-08-09,raw materials,5238.23,Expense,Inventory,UPI,Business,Retail
+T1016,2026-08-09,equipment maintenance,2071.25,Expense,Maintenance,Card,Business,Retail
+T1439,2026-08-10,part time salary,17958.2,Income,Salary,Bank,Personal,None
+T0805,2026-08-10,shoes,1129.19,Expense,Shopping,Cash,Personal,None
+T0553,2026-08-11,cab ride,314.65,Expense,Transport,UPI,Business,Cafe
+T0229,2026-08-11,monthly rent,6969.96,Expense,Rent,Card,Personal,None
+T0584,2026-08-11,monthly rent,11269.8,Expense,Rent,UPI,Personal,None
+T0494,2026-08-12,household items,1035.09,Expense,Shopping,Cash,Personal,None
+T0320,2026-08-12,subscription,488.29,Expense,Entertainment,UPI,Personal,None
+T0096,2026-08-13,coffee,223.92,Expense,Food,Card,Personal,None
+T0466,2026-08-13,printing flyers,1440.34,Expense,Marketing,Bank,Business,Freelancer
+T0487,2026-08-15,shoes,1082.43,Expense,Shopping,Card,Personal,None
+T0406,2026-08-15,movie ticket,556.06,Expense,Entertainment,Card,Personal,None
+T1284,2026-08-16,outing,586.1,Expense,Entertainment,UPI,Personal,None
+T1188,2026-08-16,outing,479.78,Expense,Entertainment,Bank,Personal,None
+T0796,2026-08-16,household items,1457.22,Expense,Shopping,Bank,Personal,None
+T1242,2026-08-16,shop repair,1926.71,Expense,Maintenance,Card,Business,Cafe
+T1493,2026-08-16,grocery shopping,273.12,Expense,Food,Bank,Personal,None
+T1385,2026-08-16,medicine,831.29,Expense,Healthcare,Bank,Personal,None
+T1087,2026-08-16,coffee,360.38,Expense,Food,UPI,Personal,None
+T0976,2026-08-18,books,1418.75,Expense,Education,Card,Personal,None
+T0907,2026-08-19,staff payment,9440.32,Expense,Employee Salary,UPI,Business,Cafe
+T0786,2026-08-19,college fees,2568.26,Expense,Education,Card,Personal,None
+T1138,2026-08-19,cab ride,202.55,Expense,Transport,Bank,Personal,None
+T1257,2026-08-19,monthly rent,10408.5,Expense,Rent,Bank,Personal,None
+T0515,2026-08-19,train ticket,233.01,Expense,Transport,Card,Personal,None
+T1221,2026-08-19,outing,393.12,Expense,Entertainment,Cash,Personal,None
+T0963,2026-08-20,equipment maintenance,2070.75,Expense,Maintenance,Cash,Business,Retail
+T0264,2026-08-20,advertisement,1223.42,Expense,Marketing,Bank,Business,Salon
+T0941,2026-08-20,doctor visit,564.33,Expense,Healthcare,UPI,Personal,None
+T0353,2026-08-21,monthly rent,9235.03,Expense,Rent,Cash,Personal,None
+T0180,2026-08-21,part time salary,24578.9,Income,Salary,Bank,Personal,None
+T0593,2026-08-22,online shopping,1330.62,Expense,Shopping,Cash,Business,Retail
+T1429,2026-08-22,monthly rent,7681.39,Expense,Rent,Bank,Personal,None
+T1302,2026-08-22,product sales,9821.4,Income,Sales,Cash,Business,Freelancer
+T0906,2026-08-22,college fees,2167.97,Expense,Education,UPI,Personal,None
+T0671,2026-08-23,train ticket,318.32,Expense,Transport,UPI,Personal,None
+T1465,2026-08-23,product purchase,6119.29,Expense,Inventory,UPI,Business,Retail
+T0150,2026-08-23,monthly salary,17382.04,Income,Salary,Bank,Personal,None
+T1214,2026-08-23,monthly salary,19157.93,Income,Salary,UPI,Personal,None
+T0996,2026-08-23,equipment maintenance,1898.8,Expense,Maintenance,Bank,Business,Cafe
+T0208,2026-08-24,course fee,2348.84,Expense,Education,Cash,Personal,None
+T0225,2026-08-24,shop repair,1830.1,Expense,Maintenance,Bank,Business,Salon
+T1500,2026-08-25,bus ticket,287.73,Expense,Transport,UPI,Personal,None
+T1209,2026-08-25,online shopping,915.73,Expense,Shopping,Card,Personal,None
+T0490,2026-08-25,outing,579.35,Expense,Entertainment,Cash,Personal,None
+T0745,2026-08-26,books,2350.33,Expense,Education,Card,Personal,None
+T0032,2026-08-26,college fees,2866.83,Expense,Education,UPI,Personal,None
+T0506,2026-08-26,electricity bill,1642.17,Expense,Electricity,Cash,Business,Cafe
+T0629,2026-08-27,vegetables,307.05,Expense,Food,Bank,Personal,None
+T1352,2026-08-28,petrol,175.67,Expense,Transport,UPI,Business,Salon
+T1272,2026-08-28,outing,554.82,Expense,Entertainment,UPI,Personal,None
+T0803,2026-08-28,monthly rent,8138.41,Expense,Rent,Cash,Personal,None
+T0881,2026-08-29,monthly rent,11638.78,Expense,Rent,Card,Personal,None
+T1132,2026-08-29,bus ticket,279.75,Expense,Transport,Bank,Personal,None
+T0254,2026-08-29,auto fare,308.32,Expense,Transport,Bank,Personal,None
+T0116,2026-08-30,college fees,2266.7,Expense,Education,Card,Personal,None
+T1061,2026-08-30,subscription,569.45,Expense,Entertainment,UPI,Personal,None
+T1354,2026-09-01,advertisement,1704.97,Expense,Marketing,Bank,Business,Retail
+T0956,2026-09-01,stock purchase,8207.61,Expense,Inventory,Bank,Business,Cafe
+T1133,2026-09-02,product sales,10753.9,Income,Sales,Bank,Business,Retail
+T1031,2026-09-02,medical test,699.36,Expense,Healthcare,Card,Personal,None
+T0209,2026-09-03,online shopping,1338.57,Expense,Shopping,Card,Personal,None
+T0120,2026-09-03,raw materials,7758.21,Expense,Inventory,Cash,Business,Retail
+T1232,2026-09-04,movie ticket,376.72,Expense,Entertainment,Card,Personal,None
+T0287,2026-09-04,books,2091.26,Expense,Education,Card,Personal,None
+T0270,2026-09-04,online shopping,1253.83,Expense,Shopping,Cash,Personal,None
+T1464,2026-09-05,monthly rent,6775.25,Expense,Rent,Cash,Personal,None
+T0147,2026-09-05,monthly rent,6218.79,Expense,Rent,Card,Personal,None
+T0163,2026-09-06,clothes purchase,1480.47,Expense,Shopping,Card,Personal,None
+T1106,2026-09-06,cab ride,211.33,Expense,Transport,Cash,Business,Retail
+T1225,2026-09-06,equipment maintenance,1933.3,Expense,Maintenance,Card,Business,Salon
+T1433,2026-09-09,auto fare,300.27,Expense,Transport,Card,Business,Retail
+T0251,2026-09-09,petrol,200.99,Expense,Transport,Bank,Personal,None
+T0734,2026-09-09,equipment maintenance,1387.07,Expense,Maintenance,Cash,Business,Salon
+T1315,2026-09-09,equipment maintenance,2003.73,Expense,Maintenance,UPI,Business,Salon
+T0303,2026-09-10,shoes,1389.78,Expense,Shopping,Bank,Business,Freelancer
+T0645,2026-09-12,product sales,7964.72,Income,Sales,Bank,Business,Freelancer
+T0057,2026-09-12,movie ticket,424.47,Expense,Entertainment,Card,Personal,None
+T0308,2026-09-12,part time salary,14743.03,Income,Salary,Card,Personal,None
+T0975,2026-09-12,online shopping,1126.62,Expense,Shopping,Cash,Personal,None
+T0275,2026-09-12,medicine,603.77,Expense,Healthcare,Bank,Personal,None
+T1262,2026-09-12,clothes purchase,1241.76,Expense,Shopping,UPI,Business,Salon
+T0836,2026-09-13,employee salary,13026.98,Expense,Employee Salary,Card,Business,Freelancer
+T0187,2026-09-14,service revenue,9043.19,Income,Sales,Card,Business,Cafe
+T0657,2026-09-15,stock purchase,6850.47,Expense,Inventory,Bank,Business,Salon
+T0013,2026-09-16,shop repair,2087.11,Expense,Maintenance,Bank,Business,Cafe
+T0138,2026-09-17,petrol,244.93,Expense,Transport,Card,Business,Cafe
+T0607,2026-09-19,train ticket,223.79,Expense,Transport,Cash,Personal,None
+T0982,2026-09-19,books,2314.65,Expense,Education,Cash,Personal,None
+T1068,2026-09-19,electricity bill,2176.11,Expense,Electricity,UPI,Business,Cafe
+T0089,2026-09-20,equipment maintenance,1809.29,Expense,Maintenance,Cash,Business,Freelancer
+T0920,2026-09-20,monthly rent,8279.49,Expense,Rent,UPI,Personal,None
+T1046,2026-09-20,shop repair,2318.12,Expense,Maintenance,Cash,Business,Freelancer
+T0485,2026-09-21,staff payment,10798.21,Expense,Employee Salary,UPI,Business,Freelancer
+T0326,2026-09-22,online shopping,957.27,Expense,Shopping,Cash,Personal,None
+T0531,2026-09-23,product sales,9291.22,Income,Sales,Cash,Business,Retail
+T0927,2026-09-24,grocery shopping,273.42,Expense,Food,Card,Personal,None
+T1049,2026-09-24,movie ticket,632.89,Expense,Entertainment,UPI,Personal,None
+T1271,2026-09-24,product purchase,8175.64,Expense,Inventory,UPI,Business,Salon
+T0235,2026-09-25,auto fare,360.34,Expense,Transport,Bank,Personal,None
+T0329,2026-09-25,staff payment,13904.27,Expense,Employee Salary,Bank,Business,Salon
+T0778,2026-09-27,course fee,2054.21,Expense,Education,Bank,Personal,None
+T0918,2026-09-27,service revenue,8613.25,Income,Sales,UPI,Business,Salon
+T1008,2026-09-27,product sales,9286.09,Income,Sales,Cash,Business,Retail
+T0197,2026-09-27,shop repair,1681.81,Expense,Maintenance,UPI,Business,Salon
+T0049,2026-09-27,outing,530.93,Expense,Entertainment,Cash,Personal,None
+T1058,2026-09-28,household items,1483.59,Expense,Shopping,Bank,Personal,None
+T0100,2026-09-30,monthly rent,7662.19,Expense,Rent,UPI,Personal,None
+T0693,2026-09-30,household items,986.63,Expense,Shopping,UPI,Personal,None
+T1389,2026-09-30,advertisement,1508.64,Expense,Marketing,Bank,Business,Freelancer
+T0957,2026-10-01,restaurant bill,322.75,Expense,Food,Cash,Personal,None
+T1077,2026-10-01,monthly rent,5758.52,Expense,Rent,Bank,Personal,None
+T0218,2026-10-02,equipment maintenance,1914.75,Expense,Maintenance,Card,Business,Salon
+T1071,2026-10-03,monthly rent,7932.43,Expense,Rent,Bank,Personal,None
+T0523,2026-10-03,stationery,1893.56,Expense,Education,UPI,Personal,None
+T0909,2026-10-03,subscription,558.09,Expense,Entertainment,Cash,Personal,None
+T0156,2026-10-03,restaurant bill,264.91,Expense,Food,Card,Personal,None
+T1273,2026-10-03,train ticket,208.88,Expense,Transport,Card,Personal,None
+T0519,2026-10-04,employee salary,12723.5,Expense,Employee Salary,Cash,Business,Retail
+T0682,2026-10-04,customer payment,6639.76,Income,Sales,Cash,Business,Salon
+T0091,2026-10-04,monthly salary,16788.32,Income,Salary,Card,Personal,None
+T1421,2026-10-05,bus ticket,285.19,Expense,Transport,UPI,Personal,None
+T0864,2026-10-07,outing,661.63,Expense,Entertainment,Card,Personal,None
+T0484,2026-10-07,monthly rent,8292.99,Expense,Rent,UPI,Personal,None
+T0429,2026-10-08,clothes purchase,1458.38,Expense,Shopping,Cash,Personal,None
+T0262,2026-10-09,bus ticket,257.21,Expense,Transport,Bank,Business,Salon
+T0294,2026-10-09,clothes purchase,1412.34,Expense,Shopping,Bank,Personal,None
+T0175,2026-10-09,raw materials,7173.66,Expense,Inventory,UPI,Business,Cafe
+T1124,2026-10-10,books,1707.66,Expense,Education,UPI,Personal,None
+T0934,2026-10-11,subscription,302.11,Expense,Entertainment,Cash,Personal,None
+T0679,2026-10-11,monthly rent,9347.38,Expense,Rent,Bank,Personal,None
+T0672,2026-10-12,train ticket,162.97,Expense,Transport,Cash,Personal,None
+T0198,2026-10-13,product purchase,7022.42,Expense,Inventory,Cash,Business,Freelancer
+T1468,2026-10-13,part time salary,17672.17,Income,Salary,Cash,Personal,None
+T0114,2026-10-13,staff payment,18042.29,Expense,Employee Salary,Cash,Business,Cafe
+T0609,2026-10-14,train ticket,176.76,Expense,Transport,UPI,Business,Salon
+T1223,2026-10-14,printing flyers,1671.12,Expense,Marketing,Card,Business,Retail
+T0569,2026-10-15,train ticket,172.45,Expense,Transport,Cash,Business,Retail
+T1094,2026-10-15,movie ticket,504.68,Expense,Entertainment,Card,Personal,None
+T1161,2026-10-16,clothes purchase,673.88,Expense,Shopping,Bank,Business,Cafe
+T0196,2026-10-16,train ticket,278.03,Expense,Transport,UPI,Business,Cafe
+T0385,2026-10-17,raw materials,5899.6,Expense,Inventory,Cash,Business,Salon
+T0286,2026-10-17,employee salary,8107.8,Expense,Employee Salary,Bank,Business,Retail
+T0001,2026-10-17,medicine,798.9,Expense,Healthcare,Cash,Personal,None
+T1041,2026-10-17,social media promotion,1954.66,Expense,Marketing,Card,Business,Cafe
+T0830,2026-10-18,restaurant bill,288.58,Expense,Food,Card,Personal,None
+T0869,2026-10-18,advertisement,1677.81,Expense,Marketing,Bank,Business,Freelancer
+T1142,2026-10-18,part time salary,20585.85,Income,Salary,Cash,Personal,None
+T0766,2026-10-19,bus ticket,227.09,Expense,Transport,Card,Business,Retail
+T0589,2026-10-21,shop repair,2298.92,Expense,Maintenance,Bank,Business,Cafe
+T0266,2026-10-21,household items,949.86,Expense,Shopping,Card,Business,Retail
+T0101,2026-10-21,monthly salary,12296.35,Income,Salary,UPI,Personal,None
+T1415,2026-10-22,part time salary,14588.75,Income,Salary,Bank,Personal,None
+T1312,2026-10-22,coffee,348.75,Expense,Food,UPI,Personal,None
+T0256,2026-10-23,train ticket,237.34,Expense,Transport,UPI,Business,Freelancer
+T0371,2026-10-24,cab ride,261.15,Expense,Transport,Cash,Personal,None
+T0587,2026-10-25,monthly rent,7338.52,Expense,Rent,UPI,Personal,None
+T0742,2026-10-25,course fee,1654.8,Expense,Education,UPI,Personal,None
+T1075,2026-10-26,part time salary,19458.91,Income,Salary,Cash,Personal,None
+T1122,2026-10-26,vegetables,368.95,Expense,Food,Cash,Personal,None
+T0604,2026-10-27,movie ticket,622.01,Expense,Entertainment,Cash,Personal,None
+T1379,2026-10-27,stationery,1915.63,Expense,Education,Cash,Personal,None
+T1472,2026-10-27,equipment maintenance,1780.48,Expense,Maintenance,UPI,Business,Retail
+T0890,2026-10-27,product purchase,8197.04,Expense,Inventory,UPI,Business,Freelancer
+T0795,2026-10-27,medical test,590.63,Expense,Healthcare,Card,Personal,None
+T0105,2026-10-28,grocery shopping,295.17,Expense,Food,Cash,Personal,None
+T0521,2026-10-28,medicine,512.97,Expense,Healthcare,Card,Personal,None
+T0004,2026-10-28,electricity bill,2293.46,Expense,Electricity,Card,Business,Cafe
+T0173,2026-10-28,subscription,493.06,Expense,Entertainment,Bank,Personal,None
+T0310,2026-10-28,bus ticket,250.54,Expense,Transport,Cash,Personal,None
+T0370,2026-10-29,doctor visit,631.3,Expense,Healthcare,Card,Personal,None
+T1499,2026-10-29,food delivery,360.04,Expense,Food,Card,Business,Freelancer
+T1463,2026-10-31,vegetables,292.56,Expense,Food,Card,Business,Retail
+T1116,2026-10-31,coffee,323.97,Expense,Food,Cash,Business,Freelancer
+T0946,2026-10-31,grocery shopping,245.44,Expense,Food,Card,Business,Freelancer
+T0202,2026-11-02,part time salary,18165.53,Income,Salary,Card,Personal,None
+T0965,2026-11-02,auto fare,255.8,Expense,Transport,Card,Business,Freelancer
+T0220,2026-11-02,equipment maintenance,2029.47,Expense,Maintenance,Bank,Business,Cafe
+T0298,2026-11-03,auto fare,274.38,Expense,Transport,Bank,Personal,None
+T0978,2026-11-03,clothes purchase,690.53,Expense,Shopping,UPI,Business,Salon
+T0925,2026-11-03,train ticket,315.93,Expense,Transport,UPI,Personal,None
+T0292,2026-11-04,social media promotion,1366.89,Expense,Marketing,Card,Business,Cafe
+T0473,2026-11-05,household items,890.9,Expense,Shopping,Card,Business,Retail
+T1277,2026-11-05,equipment maintenance,2834.96,Expense,Maintenance,UPI,Business,Freelancer
+T0565,2026-11-05,medicine,891.89,Expense,Healthcare,Cash,Personal,None
+T0731,2026-11-05,subscription,517.63,Expense,Entertainment,Bank,Personal,None
+T1376,2026-11-05,staff payment,12029.02,Expense,Employee Salary,Bank,Business,Salon
+T0470,2026-11-06,monthly rent,7170.82,Expense,Rent,UPI,Personal,None
+T0919,2026-11-06,electricity bill,1655.36,Expense,Electricity,Cash,Business,Cafe
+T0728,2026-11-06,household items,1301.64,Expense,Shopping,UPI,Personal,None
+T0327,2026-11-06,social media promotion,1812.69,Expense,Marketing,UPI,Business,Retail
+T0535,2026-11-06,service revenue,7355.58,Income,Sales,Bank,Business,Cafe
+T1237,2026-11-07,vegetables,395.8,Expense,Food,UPI,Personal,None
+T1480,2026-11-07,online shopping,1128.54,Expense,Shopping,UPI,Business,Retail
+T0069,2026-11-07,outing,532.55,Expense,Entertainment,UPI,Personal,None
+T0431,2026-11-07,food delivery,239.25,Expense,Food,Bank,Personal,None
+T1065,2026-11-08,doctor visit,685.49,Expense,Healthcare,Bank,Personal,None
+T1263,2026-11-08,employee salary,13712.2,Expense,Employee Salary,Card,Business,Freelancer
+T0139,2026-11-08,books,2464.83,Expense,Education,UPI,Personal,None
+T0625,2026-11-08,monthly rent,10294.19,Expense,Rent,Card,Personal,None
+T1264,2026-11-09,medical test,611.8,Expense,Healthcare,Card,Personal,None
+T0236,2026-11-09,part time salary,18382.74,Income,Salary,Card,Personal,None
+T1469,2026-11-10,printing flyers,1177.11,Expense,Marketing,Card,Business,Cafe
+T0790,2026-11-10,online shopping,858.76,Expense,Shopping,Bank,Personal,None
+T0169,2026-11-11,clothes purchase,1170.89,Expense,Shopping,Cash,Business,Freelancer
+T0124,2026-11-11,part time salary,12336.5,Income,Salary,Bank,Personal,None
+T0703,2026-11-11,printing flyers,1309.83,Expense,Marketing,Card,Business,Salon
+T0879,2026-11-11,outing,498.52,Expense,Entertainment,Bank,Personal,None
+T0076,2026-11-11,raw materials,7844.27,Expense,Inventory,Bank,Business,Salon
+T1195,2026-11-13,movie ticket,356.63,Expense,Entertainment,Card,Personal,None
+T1258,2026-11-14,monthly rent,8603.39,Expense,Rent,Card,Personal,None
+T0055,2026-11-15,product purchase,8101.46,Expense,Inventory,Card,Business,Retail
+T1441,2026-11-15,movie ticket,559.66,Expense,Entertainment,Bank,Personal,None
+T0099,2026-11-16,electricity bill,1801.66,Expense,Electricity,Cash,Business,Cafe
+T0755,2026-11-16,books,1782.58,Expense,Education,UPI,Personal,None
+T0107,2026-11-17,stationery,2879.95,Expense,Education,Card,Personal,None
+T0066,2026-11-17,product sales,10367.69,Income,Sales,UPI,Business,Salon
+T0050,2026-11-17,customer payment,5688.77,Income,Sales,Cash,Business,Salon
+T0367,2026-11-17,product sales,8669.47,Income,Sales,UPI,Business,Cafe
+T0201,2026-11-18,shop repair,2128.8,Expense,Maintenance,Bank,Business,Freelancer
+T0760,2026-11-18,product sales,9383.8,Income,Sales,Cash,Business,Freelancer
+T1443,2026-11-18,product purchase,7055.99,Expense,Inventory,UPI,Business,Retail
+T1372,2026-11-18,doctor visit,959.28,Expense,Healthcare,Cash,Personal,None
+T1288,2026-11-19,online shopping,1337.01,Expense,Shopping,Bank,Business,Retail
+T0051,2026-11-19,employee salary,13229.19,Expense,Employee Salary,UPI,Business,Salon
+T1337,2026-11-19,food delivery,270.43,Expense,Food,Cash,Personal,None
+T0736,2026-11-20,shoes,1329.21,Expense,Shopping,UPI,Personal,None
+T0083,2026-11-20,books,2721.94,Expense,Education,UPI,Personal,None
+T0393,2026-11-20,coffee,231.76,Expense,Food,UPI,Business,Freelancer
+T0491,2026-11-21,raw materials,6823.53,Expense,Inventory,Cash,Business,Retail
+T0844,2026-11-21,advertisement,1603.25,Expense,Marketing,Cash,Business,Retail
+T1245,2026-11-21,household items,1081.83,Expense,Shopping,Bank,Business,Salon
+T0048,2026-11-23,electricity bill,2142.51,Expense,Electricity,UPI,Business,Retail
+T1329,2026-11-25,household items,958.26,Expense,Shopping,Cash,Personal,None
+T0655,2026-11-25,monthly rent,11705.64,Expense,Rent,UPI,Personal,None
+T1102,2026-11-25,clothes purchase,586.38,Expense,Shopping,UPI,Business,Salon
+T1153,2026-11-25,customer payment,7374.89,Income,Sales,Cash,Business,Retail
+T0482,2026-11-25,service revenue,6900.02,Income,Sales,Cash,Business,Cafe
+T1496,2026-11-25,coffee,413.77,Expense,Food,Bank,Personal,None
+T0659,2026-11-25,monthly rent,8285.24,Expense,Rent,UPI,Personal,None
+T1482,2026-11-26,medical test,684.12,Expense,Healthcare,Bank,Personal,None
+T0188,2026-11-26,clothes purchase,1208.94,Expense,Shopping,Card,Business,Retail
+T0449,2026-11-28,monthly rent,7260.03,Expense,Rent,Card,Personal,None
+T0022,2026-11-28,equipment maintenance,1918.72,Expense,Maintenance,UPI,Business,Salon
+T0669,2026-11-28,auto fare,135.93,Expense,Transport,Cash,Business,Cafe
+T0651,2026-11-29,outing,666.41,Expense,Entertainment,Bank,Personal,None
+T0902,2026-11-29,advertisement,1393.8,Expense,Marketing,UPI,Business,Cafe
+T1185,2026-11-30,household items,1006.79,Expense,Shopping,Card,Personal,None
+T0756,2026-11-30,electricity bill,2652.89,Expense,Electricity,Card,Business,Retail
+T0740,2026-12-01,coffee,359.51,Expense,Food,Cash,Personal,None
+T0846,2026-12-01,service revenue,9072.01,Income,Sales,Cash,Business,Freelancer
+T0442,2026-12-02,shop repair,1988.23,Expense,Maintenance,Card,Business,Retail
+T0437,2026-12-02,bus ticket,336.22,Expense,Transport,Bank,Business,Retail
+T0709,2026-12-02,household items,765.93,Expense,Shopping,UPI,Business,Freelancer
+T1083,2026-12-02,stock purchase,6437.72,Expense,Inventory,UPI,Business,Retail
+T0958,2026-12-03,bus ticket,281.38,Expense,Transport,UPI,Personal,None
+T0498,2026-12-03,part time salary,15934.69,Income,Salary,Cash,Personal,None
+T1104,2026-12-03,course fee,2095.98,Expense,Education,Card,Personal,None
+T1063,2026-12-03,electricity bill,2172.2,Expense,Electricity,UPI,Business,Salon
+T1309,2026-12-03,stationery,2570.24,Expense,Education,Bank,Personal,None
+T1173,2026-12-03,subscription,509.38,Expense,Entertainment,UPI,Personal,None
+T0666,2026-12-04,part time salary,16816.1,Income,Salary,Card,Personal,None
+T0853,2026-12-04,staff payment,11065.88,Expense,Employee Salary,Card,Business,Retail
+T0809,2026-12-04,monthly salary,20229.6,Income,Salary,Cash,Personal,None
+T1024,2026-12-04,monthly rent,11084.87,Expense,Rent,Cash,Personal,None
+T1333,2026-12-05,monthly rent,7692.64,Expense,Rent,Card,Personal,None
+T1250,2026-12-05,staff payment,8999.23,Expense,Employee Salary,Card,Business,Cafe
+T0983,2026-12-05,train ticket,214.75,Expense,Transport,Cash,Personal,None
+T1320,2026-12-05,outing,483.17,Expense,Entertainment,Cash,Personal,None
+T1234,2026-12-06,online shopping,1793.83,Expense,Shopping,Cash,Personal,None
+T0352,2026-12-06,employee salary,15819.55,Expense,Employee Salary,UPI,Business,Salon
+T1217,2026-12-06,coffee,267.15,Expense,Food,Bank,Business,Retail
+T0854,2026-12-07,stationery,2610.15,Expense,Education,UPI,Personal,None
+T0977,2026-12-07,equipment maintenance,1837.17,Expense,Maintenance,Cash,Business,Cafe
+T0331,2026-12-07,part time salary,16463.63,Income,Salary,Bank,Personal,None
+T0690,2026-12-08,part time salary,17819.46,Income,Salary,UPI,Personal,None
+T0706,2026-12-08,electricity bill,1996.35,Expense,Electricity,Cash,Business,Cafe
+T0246,2026-12-08,bus ticket,244.35,Expense,Transport,Cash,Business,Freelancer
+T0122,2026-12-09,part time salary,13799.12,Income,Salary,UPI,Personal,None
+T1081,2026-12-09,doctor visit,687.31,Expense,Healthcare,UPI,Personal,None
+T0863,2026-12-09,course fee,2748.88,Expense,Education,Bank,Personal,None
+T1280,2026-12-09,advertisement,1416.54,Expense,Marketing,Card,Business,Freelancer
+T0730,2026-12-10,clothes purchase,1053.38,Expense,Shopping,Bank,Personal,None
+T0441,2026-12-10,employee salary,13364.15,Expense,Employee Salary,UPI,Business,Salon
+T0300,2026-12-10,medicine,816.44,Expense,Healthcare,Bank,Personal,None
+T0383,2026-12-11,train ticket,160.6,Expense,Transport,Card,Personal,None
+T0960,2026-12-12,stock purchase,7384.01,Expense,Inventory,UPI,Business,Freelancer
+T1220,2026-12-12,printing flyers,2079.19,Expense,Marketing,Cash,Business,Retail
+T1086,2026-12-13,product purchase,7362.28,Expense,Inventory,Bank,Business,Salon
+T0514,2026-12-13,printing flyers,1254.96,Expense,Marketing,Card,Business,Freelancer
+T0707,2026-12-14,household items,942.67,Expense,Shopping,Bank,Business,Retail
+T1278,2026-12-14,coffee,325.52,Expense,Food,Bank,Personal,None
+T0526,2026-12-14,train ticket,175.53,Expense,Transport,Cash,Personal,None
+T0480,2026-12-15,auto fare,312.4,Expense,Transport,UPI,Personal,None
+T0897,2026-12-15,social media promotion,1454.88,Expense,Marketing,UPI,Business,Retail
+T1474,2026-12-15,auto fare,260.69,Expense,Transport,Cash,Business,Freelancer
+T0619,2026-12-15,medical test,796.83,Expense,Healthcare,Card,Personal,None
+T0596,2026-12-16,coffee,276.09,Expense,Food,Cash,Personal,None
+T1117,2026-12-18,monthly rent,11460.92,Expense,Rent,Bank,Personal,None
+T1305,2026-12-18,printing flyers,1644.86,Expense,Marketing,Cash,Business,Freelancer
+T0185,2026-12-18,monthly rent,7678.21,Expense,Rent,UPI,Personal,None
+T0568,2026-12-19,employee salary,10231.81,Expense,Employee Salary,Cash,Business,Retail
+T0843,2026-12-19,product sales,6649.25,Income,Sales,Bank,Business,Salon
+T0395,2026-12-19,grocery shopping,368.54,Expense,Food,Bank,Personal,None
+T0910,2026-12-20,petrol,361.24,Expense,Transport,Bank,Personal,None
+T0439,2026-12-21,part time salary,11440.95,Income,Salary,Card,Personal,None
+T0931,2026-12-21,petrol,234.02,Expense,Transport,Bank,Business,Cafe
+T1171,2026-12-22,auto fare,295.52,Expense,Transport,UPI,Business,Freelancer
+T1478,2026-12-22,product sales,8962.63,Income,Sales,Bank,Business,Retail
+T0312,2026-12-22,medical test,878.37,Expense,Healthcare,Bank,Personal,None
+T0524,2026-12-22,stationery,2370.82,Expense,Education,UPI,Personal,None
+T0010,2026-12-23,course fee,2359.97,Expense,Education,UPI,Personal,None
+T1248,2026-12-23,grocery shopping,261.87,Expense,Food,Card,Personal,None
+T0617,2026-12-23,household items,1249.12,Expense,Shopping,Cash,Personal,None
+T1045,2026-12-23,product sales,8074.39,Income,Sales,Card,Business,Cafe
+T0486,2026-12-23,medical test,545.6,Expense,Healthcare,UPI,Personal,None
+T0824,2026-12-24,clothes purchase,1144.99,Expense,Shopping,Cash,Personal,None
+T0033,2026-12-26,product sales,8313.09,Income,Sales,Card,Business,Retail
+T0260,2026-12-26,monthly salary,18800.66,Income,Salary,Card,Personal,None
+T0130,2026-12-27,medicine,666.87,Expense,Healthcare,UPI,Personal,None
+T1032,2026-12-28,monthly rent,5597.24,Expense,Rent,Bank,Personal,None
+T0481,2026-12-29,subscription,488.49,Expense,Entertainment,UPI,Personal,None
+T1192,2026-12-30,online shopping,930.85,Expense,Shopping,Cash,Personal,None
+T0567,2026-12-30,restaurant bill,192.47,Expense,Food,Bank,Personal,None
+T0511,2026-12-30,stationery,2254.67,Expense,Education,Bank,Personal,None
+T0451,2026-12-30,shoes,1211.18,Expense,Shopping,Card,Business,Freelancer
